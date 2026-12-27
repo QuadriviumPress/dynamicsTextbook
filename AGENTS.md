@@ -25,3 +25,9 @@ npm run extract
 ## Presentation gap
 
 Learning objectives use `{note}` and key takeaways and important equations use `{important}`. Worked examples use `{prf:example}` with visible solutions. Each `{exercise}` links to its answer in Appendix C. Preserve source numbers and the return links. After PDF extraction run `python3 scripts/link_references.py` to restore labels and callouts.
+
+## Search
+
+Appendix C and the provenance page stay in the contents and are excluded from
+site search. Both `build` and `check` run `scripts/check-site.mjs` to verify
+the published pages and index. Preserve exercise and answer links.

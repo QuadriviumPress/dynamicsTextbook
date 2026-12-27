@@ -49,6 +49,7 @@ project:
     - file: appendices/app-a-resources.md
     - file: appendices/app-b-derivations-and-approximations.md
     - file: appendices/app-c-solutions-to-problems.md
+      searchable: false
     - file: supplements.md
       children:
         - file: "py_notebooks/Ch1 Approximation Exercises.ipynb"
@@ -69,6 +70,7 @@ project:
           title: "Ch10 Central Forces Exercises"
     - file: video_links.md
     - file: provenance.md
+      searchable: false
 site:
   template: book-theme
   title: Second-Year Dynamics
