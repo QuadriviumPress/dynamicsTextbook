@@ -1,6 +1,8 @@
 (ch-10)=
 # 10. Central Forces and Motion in Space
 
+[Summary](#sec-10-8) · [Practice Problems](#sec-10-9)
+
 <!-- Source PDF page 216; printed label 207. -->
 
 ::::{note} Learning Objectives

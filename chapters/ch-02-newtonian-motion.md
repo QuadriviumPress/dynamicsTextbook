@@ -1,6 +1,8 @@
 (ch-2)=
 # 2. Newtonian Motion
 
+[Summary](#sec-2-7) · [Practice Problems](#sec-2-8)
+
 <!-- Source PDF page 38; printed label 29. -->
 
 ::::{note} Learning Objectives

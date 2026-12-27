@@ -1,6 +1,8 @@
 (ch-3)=
 # 3. Simple Harmonic Motion
 
+[Summary](#sec-3-8) · [Practice Problems](#sec-3-9)
+
 <!-- Source PDF page 61; printed label 52. -->
 
 ::::{note} Learning Objectives

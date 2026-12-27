@@ -1,6 +1,8 @@
 (ch-7)=
 # 7. Angular Momentum and Torque
 
+[Summary](#sec-7-8) · [Practice Problems](#sec-7-9)
+
 <!-- Source PDF page 147; printed label 138. -->
 
 ::::{note} Learning Objectives

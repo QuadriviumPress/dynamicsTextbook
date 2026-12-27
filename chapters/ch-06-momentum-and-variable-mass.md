@@ -1,6 +1,8 @@
 (ch-6)=
 # 6. Momentum and Variable Mass
 
+[Summary](#sec-6-7) · [Practice Problems](#sec-6-8)
+
 <!-- Source PDF page 122; printed label 113. -->
 
 ::::{note} Learning Objectives

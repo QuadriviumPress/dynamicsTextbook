@@ -1,6 +1,8 @@
 (ch-8)=
 # 8. Work and Energy
 
+[Summary](#sec-8-9) · [Practice Problems](#sec-8-10)
+
 <!-- Source PDF page 173; printed label 164. -->
 
 ::::{note} Learning Objectives

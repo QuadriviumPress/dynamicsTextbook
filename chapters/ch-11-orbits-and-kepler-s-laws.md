@@ -1,6 +1,8 @@
 (ch-11)=
 # 11. Orbits and Kepler's Laws
 
+[Summary](#sec-11-6) · [Practice Problems](#sec-11-7)
+
 <!-- Source PDF page 237; printed label 228. -->
 
 ::::{note} Learning Objectives
