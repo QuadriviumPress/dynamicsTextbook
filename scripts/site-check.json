@@ -4,5 +4,7 @@
     "provenance": false,
     "ch-01-calculus-and-vectors": true,
     "app-a-resources": true
-  }
+  },
+  "maxWebBytes": 10000000,
+  "maxExportBytes": 19000000
 }

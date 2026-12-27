@@ -87,5 +87,7 @@ site:
     - title: Original source
       url: https://github.com/QuadriviumPress/dynamicsTextbook
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/dynamicsTextbook/blob/main/SOURCES.md
