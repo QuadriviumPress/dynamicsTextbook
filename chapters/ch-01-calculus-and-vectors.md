@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 11; printed label 2. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Review of vector notation and basic calculus
 
@@ -483,9 +483,9 @@ $$
 
 ::::
 
-(example-1-1)=
-
-:::::{admonition} Sample Problem 1-1
+:::::{prf:example}
+:label: example-1-1
+:enumerator: 1-1
 
 You throw a ball straight up into the air with an initial velocity of $v_{0}$ and at an initial height of $r_{0}$. **(1) What is the maximum height that the ball reaches? (2) How long does it take for the ball to hit the ground?**
 
@@ -592,9 +592,9 @@ Here we drop the $-$ case because it is unphysical.
 
 :::::
 
-(example-1-2)=
-
-::::{admonition} Sample Problem 1-2
+::::{prf:example}
+:label: example-1-2
+:enumerator: 1-2
 
 A wheel rotating at an angular speed of $\omega _{0}$ is allowed to decelerate. After $\tau$ seconds the new angular speed is $\omega _{\tau}$. If the angular acceleration is constant, **how long does it take the wheel to come to rest and how many revolutions does the wheel make before coming to a rest?**
 
@@ -612,11 +612,7 @@ $$
 
 Here, we don’t know $\alpha$ or $t$. If we set $\omega$ = 0 at time $t$, we have 0 = $\alpha t+\omega _{0}$, where the only known quantity is $\omega _{0}$. But we can solve for $\alpha$ because we are told that the acceleration is constant. That means that the instantaneous acceleration at any time is equal to the average acceleration between any two fixed times. Between $t$ = 0 and $t = \tau$, the angular velocity decreased from $\omega _{0}$ to $\omega _{\tau}$ such that the average acceleration is:
 
-::::
-
 <!-- Source PDF page 24; printed label 15. -->
-
-::::{admonition} Continued
 
 $$
 \alpha = \frac{\Delta \omega}{\Delta t}
@@ -874,9 +870,9 @@ See [Appendix A.3](#sec-A-3) for a list of common Taylor series approximations a
 
 <!-- Source PDF page 29; printed label 20. -->
 
-(example-1-3)=
-
-::::{admonition} Sample Problem 1-3
+::::{prf:example}
+:label: example-1-3
+:enumerator: 1-3
 
 Simplify the function $f(x)=\sqrt{3+e^{x}}$ assuming $x$ is very small $(x \rightarrow 0)$. Take the first two terms of the expansion only.
 
@@ -1005,7 +1001,7 @@ LIGO is an international collaboration including more than 1200 scientists from 
 (sec-1-8)=
 ## 1.8 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter is about setting up the coordinate systems and solving for the equation of motion knowing the acceleration. This section focuses on Cartesian coordinates, where motion is described in terms of $x,y,z$:
 
@@ -1058,7 +1054,7 @@ Finally, the Chapter introduced Taylor series expansion as a method to simplify 
 
 <!-- Source PDF page 34; printed label 25. -->
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Cartesian Coordinates:**
 
@@ -1134,33 +1130,39 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-1-1)=
-
-::::{admonition} Practice Problem 1-1
+::::{exercise}
+:label: problem-1-1
+:enumerator: 1-1
 
 The equation of acceleration for a system is $a = Ce^{-t/\tau}$. If the system starts with $v = v_{0}$, what is the equation for velocity, $v(t)$?
 
+[Solution in Appendix C](#solution-1-1)
+
 ::::
 
-(problem-1-2)=
-
-::::{admonition} Practice Problem 1-2
+::::{exercise}
+:label: problem-1-2
+:enumerator: 1-2
 
 Two vectors are $\vec{a} = c\hat{\imath}+4c\hat{\jmath}$ and $\vec{b} = 3\hat{\imath}+5\hat{\jmath}$, where $c$ is a constant. What is the vector dot product $\vec{a} \cdot \vec{b}$ and cross product $\vec{a} \times \vec{b}$?
 
+[Solution in Appendix C](#solution-1-2)
+
 ::::
 
-(problem-1-3)=
-
-::::{admonition} Practice Problem 1-3
+::::{exercise}
+:label: problem-1-3
+:enumerator: 1-3
 
 Two vectors are $\vec{a} = 2k\hat{\imath}+2\hat{\jmath}$ and $\vec{b} = 3\hat{\imath}+3k\hat{\jmath}$, where $k$ is a constant. What is the angle between these vectors?
 
+[Solution in Appendix C](#solution-1-3)
+
 ::::
 
-(problem-1-4)=
-
-::::{admonition} Practice Problem 1-4
+::::{exercise}
+:label: problem-1-4
+:enumerator: 1-4
 
 Find $\vec{a} \cdot \vec{b}$ if:
 
@@ -1174,13 +1176,15 @@ $$
 
 d) What value(s) of the constant $c$ in part c) would make $\vec{a}$ and $\vec{b}$ perpendicular?
 
+[Solution in Appendix C](#solution-1-4)
+
 ::::
 
 <!-- Source PDF page 36; printed label 27. -->
 
-(problem-1-5)=
-
-::::{admonition} Practice Problem 1-5
+::::{exercise}
+:label: problem-1-5
+:enumerator: 1-5
 
 For the vectors $\vec{a} = 9\hat{\imath} - 3\hat{\jmath} + 2\hat{k}, \vec{b} = -4\hat{\imath} - 5\hat{\jmath} + 2\hat{k}$, and $\vec{c} = 3s\hat{\imath} + 3\hat{\jmath} + 9s\hat{k}$, solve:
 
@@ -1196,11 +1200,13 @@ $$
 \mathrm{d}) \vec{c} \times \vec{a}
 $$
 
+[Solution in Appendix C](#solution-1-5)
+
 ::::
 
-(problem-1-6)=
-
-::::{admonition} Practice Problem 1-6
+::::{exercise}
+:label: problem-1-6
+:enumerator: 1-6
 
 Two vectors are $\vec{a} = 2\hat{\imath} + \hat{\jmath} + \hat{k}$ and $\vec{b} = \hat{\imath} + 2\hat{\jmath} + \hat{k}$. Solve the following triple cross products:
 
@@ -1212,11 +1218,13 @@ $$
 \end{aligned}
 $$
 
+[Solution in Appendix C](#solution-1-6)
+
 ::::
 
-(problem-1-7)=
-
-::::{admonition} Practice Problem 1-7
+::::{exercise}
+:label: problem-1-7
+:enumerator: 1-7
 
 For each of the following, find the plane-polar $(r,\theta)$ coordinates or equation.
 
@@ -1231,29 +1239,35 @@ $$
 \end{aligned}
 $$
 
+[Solution in Appendix C](#solution-1-7)
+
 ::::
 
-(problem-1-8)=
-
-::::{admonition} Practice Problem 1-8
+::::{exercise}
+:label: problem-1-8
+:enumerator: 1-8
 
 A particle moves in a cloud chamber such that its position can be described by $r = e^{2t}$ and $\theta = t^{2}$. Find its velocity and acceleration. Assume all quantities are unitless.
 
+[Solution in Appendix C](#solution-1-8)
+
 ::::
 
-(problem-1-9)=
-
-::::{admonition} Practice Problem 1-9
+::::{exercise}
+:label: problem-1-9
+:enumerator: 1-9
 
 A toy car on a racing track is moving in a circle of constant radius, $R$. The speed of the car is increasing as $v = bt$, where $b$ is a positive constant. What is the angle between the total velocity and total acceleration vectors at time $t=\sqrt{\frac{R}{b}}$?
+
+[Solution in Appendix C](#solution-1-9)
 
 ::::
 
 <!-- Source PDF page 37; printed label 28. -->
 
-(problem-1-10)=
-
-::::{admonition} Practice Problem 1-10
+::::{exercise}
+:label: problem-1-10
+:enumerator: 1-10
 
 A cat goes for a walk in a spiral path. In polar coordinates, the cat’s radius and angle coordinates are given by $r(t) = be^{kt}$ and $\theta (t) = ct$, where $b, k$, and $c$ are all positive constants.
 
@@ -1263,11 +1277,13 @@ b) What is the cat’s acceleration, in polar coordinates?
 
 c) Show that the angle between the velocity and acceleration is a constant.
 
+[Solution in Appendix C](#solution-1-10)
+
 ::::
 
-(problem-1-11)=
-
-::::{admonition} Practice Problem 1-11
+::::{exercise}
+:label: problem-1-11
+:enumerator: 1-11
 
 For small $x$, solve the first *three* terms of the Taylor series for
 
@@ -1283,11 +1299,13 @@ $$
 \mathrm{c}) f(x) = \ln (1 - x)
 $$
 
+[Solution in Appendix C](#solution-1-11)
+
 ::::
 
-(problem-1-12)=
-
-::::{admonition} Practice Problem 1-12
+::::{exercise}
+:label: problem-1-12
+:enumerator: 1-12
 
 For small $x$, solve the first *two* terms of the Taylor series for
 
@@ -1303,11 +1321,13 @@ $$
 \mathrm{c}) \ln (x^{2}+ 3x + 2)
 $$
 
+[Solution in Appendix C](#solution-1-12)
+
 ::::
 
-(problem-1-13)=
-
-::::{admonition} Practice Problem 1-13
+::::{exercise}
+:label: problem-1-13
+:enumerator: 1-13
 
 Plot the functions and Taylor series approximations (first three non-zero terms) for the following functions ([sample Python script](https://github.com/QuadriviumPress/dynamicsTextbook/tree/main/py_notebooks)).
 
@@ -1318,5 +1338,7 @@ b) $f(x) = 2e^{x^{2}}$ for $x \approx 0$
 c) $f(x) = \ln(1 + x)$ for $x \approx 0$
 
 d) $e^{x}$ for $x \approx 2$
+
+[Solution in Appendix C](#solution-1-13)
 
 ::::

@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 173; printed label 164. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Define work and kinetic energy
 
@@ -520,9 +520,9 @@ Zero curl is sufficient for a smooth force to be conservative on a simply connec
 (sec-8-5-2)=
 ### 8.5.2 Example Conservative Forces
 
-(example-8-1)=
-
-::::{admonition} Sample Problem 8-1
+::::{prf:example}
+:label: example-8-1
+:enumerator: 8-1
 
 **Show that the gravitational force is a conservative force.**
 
@@ -567,9 +567,9 @@ because the force has no $\theta$ or $\varphi$ dependence. That is, $\frac{\part
 
 ::::
 
-(example-8-2)=
-
-::::{admonition} Sample Problem 8-2
+::::{prf:example}
+:label: example-8-2
+:enumerator: 8-2
 
 **Is the force** $\vec{F} = x^{2}yz\hat{\imath} - xyz^{2}\hat{k}$ **conservative?**
 
@@ -766,9 +766,9 @@ $$
 
 Note for the above we are assuming that $U$ is twice continuously differentiable. If $U$ can be differentiated twice, then its partial derivatives are independent of the order and all terms cancel (e.g., $\frac{\partial ^{2}U}{\partial y\partial z} = \frac{\partial ^{2}U}{\partial z\partial y}$).
 
-(example-8-3)=
-
-::::{admonition} Sample Problem 8-3
+::::{prf:example}
+:label: example-8-3
+:enumerator: 8-3
 
 A potential energy has the function of $U(r) = U_{0}- \frac{1}{2} A\sigma ^{2}e^{-r^{2}/\sigma ^{2}}$, where $U_{0}, A$, and $\sigma$ are all constants. **What is the force for this potential?**
 
@@ -776,11 +776,7 @@ A potential energy has the function of $U(r) = U_{0}- \frac{1}{2} A\sigma ^{2}e^
 
 Since the potential energy has a radial component only, we only need the radial component
 
-::::
-
 <!-- Source PDF page 188; printed label 179. -->
-
-::::{admonition} Continued
 
 of the gradient $(\vec{F} = -\vec{\nabla}U)$ to find the force.
 
@@ -828,9 +824,9 @@ A ball rolling on the same potential graph from [Figure 8.5](#fig-8-5).
 
 <!-- Source PDF page 189; printed label 180. -->
 
-(example-8-4)=
-
-::::{admonition} Sample Problem 8-4
+::::{prf:example}
+:label: example-8-4
+:enumerator: 8-4
 
 A particle is moving in one dimension under the influence of the potential $U(x) = 2x^{3}-3x^{2}-12x+30$, where all values are in SI units. **Find the equilibrium point(s) of this potential. Which point(s) are stable?**
 
@@ -864,9 +860,9 @@ Lagrange points are special locations where gravity from the Sun and a planet, t
 
 ::::
 
-(example-8-5)=
-
-::::{admonition} Sample Problem 8-5
+::::{prf:example}
+:label: example-8-5
+:enumerator: 8-5
 
 A particle of mass $m$ moves in a potential given by the following equation: $U = k(\frac{1}{3} x^{2}+4y^{2})$. **What is the equation for acceleration for the particle in both** $x$ **and** $y$ **coordinates?**
 
@@ -904,11 +900,7 @@ $$
 \ddot{y} = - \frac{8}{m} ky
 $$
 
-::::
-
 <!-- Source PDF page 191; printed label 182. -->
-
-::::{admonition} Continued
 
 Note that both of these accelerations have the form of simple harmonic motion (see [Chapter 3](#ch-3)). Thus, this potential represents a 2-D harmonic oscillator.
 
@@ -916,9 +908,9 @@ Note that both of these accelerations have the form of simple harmonic motion (s
 
 ::::
 
-(example-8-6)=
-
-::::{admonition} Sample Problem 8-6
+::::{prf:example}
+:label: example-8-6
+:enumerator: 8-6
 
 A particle of mass $m$ is moving under the influence of a potential of $U = Ay^{2}e^{-x}$, where $A$ is a constant. No other forces act on the particle. **Find the work required to move the particle under a straight path from points $(2,1)$ to $(2,3)$.**
 
@@ -960,7 +952,7 @@ As you can see we can get the same answer with both cases.
 (sec-8-9)=
 ## 8.9 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter introduces kinetic energy, potential energy, and work. These are fundamental concepts in physics. Energy is a scalar quantity, which can make physics problems easier to solve.
 
@@ -1004,11 +996,7 @@ $$
 
 The potential energy is important to setting how a system, when released, will move because it directly connects to a force. The chapter also classifies equilibrium points of a one-dimensional potential using the force near each stationary point. Examples of conservative forces and potential energy are given for gravity.
 
-::::
-
 <!-- Source PDF page 193; printed label 184. -->
-
-::::{admonition} Continued
 
 For systems with only conservative forces, $\Delta W_{nc}= 0$, so
 
@@ -1020,7 +1008,7 @@ and mechanical energy is conserved ($K + U$ = constant).
 
 ::::
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Work:**
 
@@ -1074,11 +1062,7 @@ $$
 \vec{F} = -\vec{\nabla}U
 $$
 
-::::
-
 <!-- Source PDF page 194; printed label 185. -->
-
-::::{admonition} Continued
 
 **Potential Energy:**
 
@@ -1101,9 +1085,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-8-1)=
-
-::::{admonition} Practice Problem 8-1
+::::{exercise}
+:label: problem-8-1
+:enumerator: 8-1
 
 Find the work done in each of the following cases:
 
@@ -1113,11 +1097,13 @@ b) Pushing a 1000 kg car 100 m up a $10^{\circ}$ incline at constant speed. Negl
 
 c) A particle moving under a force $\vec{F} = (x^{2}+ 3x + 4)\hat{\imath}$ from $x$ = 1 to $x$ = 3.
 
+[Solution in Appendix C](#solution-8-1)
+
 ::::
 
-(problem-8-2)=
-
-::::{admonition} Practice Problem 8-2
+::::{exercise}
+:label: problem-8-2
+:enumerator: 8-2
 
 Calculate the escape velocity for the Sun at:
 
@@ -1129,11 +1115,13 @@ c) The average orbital radius of Neptune (30.1 au).
 
 d) Plot the escape velocity as a function of distance from the Sun.
 
+[Solution in Appendix C](#solution-8-2)
+
 ::::
 
-(problem-8-3)=
-
-::::{admonition} Practice Problem 8-3
+::::{exercise}
+:label: problem-8-3
+:enumerator: 8-3
 
 For each of the following forces, determine if the force is conservative.
 
@@ -1151,21 +1139,25 @@ $$
 
 d) $\vec{F} = r\sin (2\varphi)\hat{r} + r\cos (2\varphi)\hat{\varphi} + 3\hat{z}$ (Hint: use cylindrical coordinates)
 
+[Solution in Appendix C](#solution-8-3)
+
 ::::
 
-(problem-8-4)=
-
-::::{admonition} Practice Problem 8-4
+::::{exercise}
+:label: problem-8-4
+:enumerator: 8-4
 
 A force has the form $\vec{F} = (ax + by^{2})\hat{\imath} + (cxy)\hat{\jmath}$, where $a, b$, and $c$ are all constants. Under what condition(s) is this force conservative?
+
+[Solution in Appendix C](#solution-8-4)
 
 ::::
 
 <!-- Source PDF page 196; printed label 187. -->
 
-(problem-8-5)=
-
-::::{admonition} Practice Problem 8-5
+::::{exercise}
+:label: problem-8-5
+:enumerator: 8-5
 
 What value of $c$ will make
 
@@ -1177,11 +1169,13 @@ $$
 
 a conservative force?
 
+[Solution in Appendix C](#solution-8-5)
+
 ::::
 
-(problem-8-6)=
-
-::::{admonition} Practice Problem 8-6
+::::{exercise}
+:label: problem-8-6
+:enumerator: 8-6
 
 Find the equation for the conservative force that produces the following potentials:
 
@@ -1193,29 +1187,35 @@ $$
 \mathrm{b}) U = x^{2}y^{2}+ z^{3}
 $$
 
+[Solution in Appendix C](#solution-8-6)
+
 ::::
 
-(problem-8-7)=
-
-::::{admonition} Practice Problem 8-7
+::::{exercise}
+:label: problem-8-7
+:enumerator: 8-7
 
 A particle can move only along the $x$-axis. It is in a potential defined as $U = Bx + A/x$, where $B$ and $A$ are constants. What is the equilibrium position of this particle?
 
+[Solution in Appendix C](#solution-8-7)
+
 ::::
 
-(problem-8-8)=
-
-::::{admonition} Practice Problem 8-8
+::::{exercise}
+:label: problem-8-8
+:enumerator: 8-8
 
 A particle of mass $m$ moves under a potential of $U(x,y,z) = ax + by^{2}+ cz^{3}$ with no other forces acting on it. The parameters $a, b$, and $c$ are all constants. The particle is released from rest at $(1,1,1)$. If its trajectory passes through the origin, what is its speed there? (Hint: you do not need to solve any differential equations of motion for this problem.)
+
+[Solution in Appendix C](#solution-8-8)
 
 ::::
 
 <!-- Source PDF page 197; printed label 188. -->
 
-(problem-8-9)=
-
-::::{admonition} Practice Problem 8-9
+::::{exercise}
+:label: problem-8-9
+:enumerator: 8-9
 
 Famous tennis player Serena Williams is playing a match when her opponent sends the $0.0577$ kg tennis ball toward her. The ball is $1.5$ m above the ground and has a speed of $20.0$ m/s. Williams hits the ball, doing 50 J of work on it. However, due to air resistance the energy of the ball halves by the time it hits the ground.
 
@@ -1229,11 +1229,13 @@ d) Determine the total mechanical energy of the ball upon hitting the ground on 
 
 e) Determine the speed of the ball upon hitting the ground on the opponent’s side of the net.
 
+[Solution in Appendix C](#solution-8-9)
+
 ::::
 
-(problem-8-10)=
-
-::::{admonition} Practice Problem 8-10
+::::{exercise}
+:label: problem-8-10
+:enumerator: 8-10
 
 Consider the forces $F_{1}= x\hat{\imath} + y\hat{\jmath}$, and $F_{2}= y\hat{\imath} - x\hat{\jmath}$.
 
@@ -1244,5 +1246,7 @@ b) Find the work done by both forces to move a particle from position $(0,$ 0) t
 c) Note that the initial and final points in a) and b) are the same. How does the total work done from both forces compare between a) and b)? What does that mean for the forces?
 
 d) Verify your answer for c) by taking the curl of both forces.
+
+[Solution in Appendix C](#solution-8-10)
 
 ::::

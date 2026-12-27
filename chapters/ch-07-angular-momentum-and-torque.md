@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 147; printed label 138. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Introduce angular momentum and rotational dynamics
 
@@ -160,7 +160,7 @@ For example, [Figure 7.1](#fig-7-1) shows an irregularly shaped mass that is fre
 :::{figure} ../images/figures/figure-7-1.png
 :label: fig-7-1
 :enumerator: 7.1
-:alt: Figure 7.1 from the source textbook
+:alt: A small mass element lies a distance r from the fixed pivot of an irregular body swinging in a vertical plane.
 :width: 163px
 
 Definition of the moment of inertia. This object will rotate about the fixed pivot point. A tiny section of mass $m_{i}$ is located a distance $r_{i}$ from that pivot point. The total moment of inertia of this system is $I = \sum(m_{i}r_{i}^{2})$ for the whole system.
@@ -244,7 +244,7 @@ Let’s return to the pendulum program from [Chapter 3.4](#sec-3-4), but this ti
 :::{figure} ../images/figures/figure-7-4.png
 :label: fig-7-4
 :enumerator: 7.4
-:alt: Figure 7.4 from the source textbook
+:alt: A pendulum swings away from equilibrium. The force diagram resolves gravity along the string and tangent to the arc.
 :width: 455px
 
 Example of a simple pendulum. Left: The mass is in equilibrium when it is vertically downward and displaced from equilibrium when shifted an angle $\theta$ from the vertical axis. A restoring force $(F)$ moves the pendulum back to equilibrium. Right: The free-body diagram shows the labeled forces tension $(T)$ in red, gravity $(mg)$ in blue, and the restoring force $(mg\sin \theta)$ in magenta. The dotted red arrow is the radial component of gravity, $mg\cos\theta$. The net inward radial force is $T-mg\cos\theta=mv^{2}/L$.
@@ -385,9 +385,9 @@ So for a physical pendulum of any shape swinging from a pivot point that is a di
 
 In this example, we will determine the equation of motion for a physical pendulum corresponding to a single simple harmonic oscillator.
 
-(example-7-1)=
-
-::::{admonition} Sample Problem 7-1
+::::{prf:example}
+:label: example-7-1
+:enumerator: 7-1
 
 A disk of mass $m_{d}$ and radius $R$ is attached to a rod of mass $m_{r}$ and length $L$. **What is the period of oscillations if this object is set in motion about the other end of the rod?** See [Figure 7.6](#fig-7-6).
 
@@ -465,7 +465,7 @@ $$
 :::{figure} ../images/figures/figure-7-8.png
 :label: fig-7-8
 :enumerator: 7.8
-:alt: Figure 7.8 from the source textbook
+:alt: The pivot lies outside a uniform disk, a distance L from its center along a line passing through the rim.
 :width: 93px
 
 Sketch of the disk with the pivot a distance $L$ from the center of mass.
@@ -516,9 +516,9 @@ In this case, we will consider a system rolling on a surface. In ideal cases, ro
 
 <!-- Source PDF page 159; printed label 150. -->
 
-(example-7-2)=
-
-:::::{admonition} Sample Problem 7-2
+:::::{prf:example}
+:label: example-7-2
+:enumerator: 7-2
 
 A light cord is wrapped around the inner drum of a wheel of mass $m$ and pulled with a constant force $F$ to make the wheel roll. The wheel has a radius $R$ and the inner drum has a radius of $r$. If the wheel rolls without slipping, **what is the force of friction at the point of contact between the wheel and the horizontal surface?**
 
@@ -752,7 +752,7 @@ For some detail on the different types of gyroscopes, see [this article](https:/
 (sec-7-8)=
 ## 7.8 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter introduces angular momentum and torques. Angular momentum is defined as:
 
@@ -793,7 +793,7 @@ This condition allows you to simplify rolling problems. Rolling without slipping
 
 <!-- Source PDF page 167; printed label 158. -->
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Angular Momentum of a Particle:**
 
@@ -853,9 +853,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-7-1)=
-
-::::{admonition} Practice Problem 7-1
+::::{exercise}
+:label: problem-7-1
+:enumerator: 7-1
 
 Use the Parallel Axis Theorem to find expressions for the moments of inertia for each of the figures below. Assume each component has uniform density. Note the location of the axis of rotation in each case.
 
@@ -876,21 +876,25 @@ c) A rod of length $L$ and mass $M_{R}$ with a thin rectangular plate of mass $M
 
 d) A rod of length $L$ and mass $M_{R}$ with a hollow cylinder of mass $M_{C}$, inner radius $R_{1}$ and outer radius $R_{2}$ attached to one end. The axis of rotation is through the center of the rod.
 
+[Solution in Appendix C](#solution-7-1)
+
 ::::
 
 <!-- Source PDF page 169; printed label 160. -->
 
-(problem-7-2)=
-
-::::{admonition} Practice Problem 7-2
+::::{exercise}
+:label: problem-7-2
+:enumerator: 7-2
 
 A red giant star has a mass fifteen times that of our Sun (15 $\mathrm{M}_{\odot}$) and a radius of one astronomical unit $(1.5 \times 10^{8}$ km). It undergoes a sudden supernova, producing a neutron star with a radius of 20 km. Assuming only 1/10th of the star’s mass ends up in the neutron star, what happens to its rotation rate (angular speed)? Model both stars as uniform spheres and assume that the ejected material carries negligible angular momentum about the spin axis.
 
+[Solution in Appendix C](#solution-7-2)
+
 ::::
 
-(problem-7-3)=
-
-::::{admonition} Practice Problem 7-3
+::::{exercise}
+:label: problem-7-3
+:enumerator: 7-3
 
 Find expressions for the torque (magnitude and direction) in each of the following figures.
 
@@ -911,13 +915,15 @@ c) A mass $m$ hangs from a pulley of radius $R$. Find the torque about the pulle
 
 d) Two masses, $m_{1}$ and $m_{2}$, hang from opposite ends of a rope over a pulley of radius $R$. Find the net torque about the axle in terms of the tensions on the two sides.
 
+[Solution in Appendix C](#solution-7-3)
+
 ::::
 
 <!-- Source PDF page 170; printed label 161. -->
 
-(problem-7-4)=
-
-::::{admonition} Practice Problem 7-4
+::::{exercise}
+:label: problem-7-4
+:enumerator: 7-4
 
 See figure below. A piece of sticky putty of mass $m$ moves with speed $v_{0}$ and collides with a rod of length $\ell$ and mass $M$. The rod is pivoted at its center and the putty hits the rod (and sticks to it) at the far end at an angle perpendicular to the axis of the rod.
 
@@ -934,19 +940,23 @@ b) What is the angular velocity $\omega$ of the resulting rotation?
 Figure for [Problem 7-4](#problem-7-4).
 :::
 
+[Solution in Appendix C](#solution-7-4)
+
 ::::
 
-(problem-7-5)=
-
-::::{admonition} Practice Problem 7-5
+::::{exercise}
+:label: problem-7-5
+:enumerator: 7-5
 
 Two identical rods of mass $M$ and length $L$ are welded together forming a right angle. They are then allowed to rotate about a pivot point at their corner, producing a physical pendulum. What is the distance between the center of mass of the physical pendulum and the pivot point?
 
+[Solution in Appendix C](#solution-7-5)
+
 ::::
 
-(problem-7-6)=
-
-::::{admonition} Practice Problem 7-6
+::::{exercise}
+:label: problem-7-6
+:enumerator: 7-6
 
 See figure below. You have a circular disk of mass $M$ and radius $R$. The disk is hanging from a pivot point located a distance $s$ from the center of mass as shown.
 
@@ -956,11 +966,7 @@ b) What is the period of oscillations, assuming the disk is displaced a small an
 
 c) What value of $s$ gives you the smallest possible period of oscillations?
 
-::::
-
 <!-- Source PDF page 171; printed label 162. -->
-
-::::{admonition} Continued
 
 :::{figure} ../images/figures/figure-7-17.png
 :label: fig-7-17
@@ -971,11 +977,13 @@ c) What value of $s$ gives you the smallest possible period of oscillations?
 Figure for [Problem 7-6](#problem-7-6).
 :::
 
+[Solution in Appendix C](#solution-7-6)
+
 ::::
 
-(problem-7-7)=
-
-::::{admonition} Practice Problem 7-7
+::::{exercise}
+:label: problem-7-7
+:enumerator: 7-7
 
 A meter stick is pivoted at the 20cm mark and allowed to freely oscillate. What is the angular frequency of those oscillations assuming that the meter stick is displaced from equilibrium by a small amount?
 
@@ -988,11 +996,13 @@ A meter stick is pivoted at the 20cm mark and allowed to freely oscillate. What 
 Figure for [Problem 7-7](#problem-7-7).
 :::
 
+[Solution in Appendix C](#solution-7-7)
+
 ::::
 
-(problem-7-8)=
-
-::::{admonition} Practice Problem 7-8
+::::{exercise}
+:label: problem-7-8
+:enumerator: 7-8
 
 A physical pendulum is made of a uniform rod of length $L$ and a uniform solid sphere of radius $R$, as shown in [Figure 7.14](#fig-7-14) (top right). Each component has mass $M$. The pivot is at the opposite end of the rod from the sphere, so the sphere’s center is $L+R$ from the pivot.
 
@@ -1002,21 +1012,19 @@ b) What is the moment of inertia?
 
 c) Find the period of oscillations for small angles.
 
+[Solution in Appendix C](#solution-7-8)
+
 ::::
 
-(problem-7-9)=
-
-::::{admonition} Practice Problem 7-9
+::::{exercise}
+:label: problem-7-9
+:enumerator: 7-9
 
 A circular disk of mass $M$ and radius $R$ rolls down an incline (angle for the incline is $\theta$) without slipping. The moment of inertia for a disk is $\frac{1}{2} MR^{2}$.
 
 a) Draw a free-body diagram for the system.
 
-::::
-
 <!-- Source PDF page 172; printed label 163. -->
-
-::::{admonition} Continued
 
 b) Find the equations for $\sum F$ and $\sum \tau$.
 
@@ -1032,5 +1040,7 @@ d) If the coefficient of static friction is $\mu$, what is the steepest angle $\
 
 Figure for [Problem 7-9](#problem-7-9).
 :::
+
+[Solution in Appendix C](#solution-7-9)
 
 ::::

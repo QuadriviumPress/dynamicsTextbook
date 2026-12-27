@@ -24,4 +24,4 @@ npm run extract
 
 ## Presentation gap
 
-Learning objectives, definitions, sample problems, and practice problems are `{admonition}` blocks. Solutions live in an appendix rather than `{solution}` dropdowns, and there is no `{exercise}` directive. That active-learning layout is kept until a later presentation pass.
+Learning objectives use `{note}` and key takeaways and important equations use `{important}`. Worked examples use `{prf:example}` with visible solutions. Each `{exercise}` links to its answer in Appendix C. Preserve source numbers and the return links. After PDF extraction run `python3 scripts/link_references.py` to restore labels and callouts.

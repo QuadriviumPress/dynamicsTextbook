@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 257; printed label 248. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Introduction to the Lagrangian and Euler-Lagrange equations
 
@@ -119,9 +119,9 @@ satisfies $\mathrm{d}H/\mathrm{d}t=-\partial L/\partial t$. When $L$ has no expl
 (sec-12-2)=
 ## 12.2 Application to 1-D Problems
 
-(example-12-1)=
-
-::::{admonition} Sample Problem 12-1
+::::{prf:example}
+:label: example-12-1
+:enumerator: 12-1
 
 Consider a horizontal spring-mass system on a frictionless surface. **Compare the differential equation of motion for the mass using (1) Newton’s Laws, (2) Energy Conservation, and (3) the Euler-Lagrange method.**
 
@@ -169,11 +169,7 @@ $$
 \frac{\mathrm{d}}{\mathrm{d}t} \Bigg(\frac{\partial L}{\partial \dot{x}} \Bigg) = \frac{\partial L}{\partial x}
 $$
 
-::::
-
 <!-- Source PDF page 260; printed label 251. -->
-
-::::{admonition} Continued
 
 where we can use the energy terms from earlier to solve the Lagrangian,
 
@@ -230,9 +226,9 @@ until you get used to the process; doing so can make it easier to see position a
 
 <!-- Source PDF page 261; printed label 252. -->
 
-(example-12-2)=
-
-::::{admonition} Sample Problem 12-2
+::::{prf:example}
+:label: example-12-2
+:enumerator: 12-2
 
 Consider an Atwood machine with a pulley that is a solid disk of mass $M$ and radius $R (I = \frac{1}{2} MR^{2})$ and two masses, $m_{1}$ and $m_{2}$. Assume the rope is inextensible and the pulley rotates without slipping. **What is the acceleration of** $m_{1}$**?**
 
@@ -343,9 +339,9 @@ This is exactly what we got from energy conservation ([Sample Problem 9-3](#exam
 (sec-12-3)=
 ## 12.3 Application in 2-D
 
-(example-12-3)=
-
-::::{admonition} Sample Problem 12-3
+::::{prf:example}
+:label: example-12-3
+:enumerator: 12-3
 
 Consider an object of mass $m$ moving in an elliptical orbit under gravity in polar coordinates where the acceleration due to gravity changes with position. **Solve the Euler-Lagrange equations for this object.**
 
@@ -478,9 +474,9 @@ You will also notice that this is the effective force for a system moving under 
 
 The following problem includes rolling and translational motion.
 
-(example-12-4)=
-
-::::{admonition} Sample Problem 12-4
+::::{prf:example}
+:label: example-12-4
+:enumerator: 12-4
 
 A sphere rolls down an incline of angle $\theta$ without slipping. Assume that the moment of inertia of the sphere is $\frac{2}{5} MR^{2}$. **Solve the Euler-Lagrange equations for the rolling sphere.** Assume $U$ = 0 at $x$ = 0 at the top of the incline.
 
@@ -583,9 +579,9 @@ For this problem, the solution is not a simple differential equation. Consider w
 
 <!-- Source PDF page 268; printed label 259. -->
 
-(example-12-5)=
-
-::::{admonition} Sample Problem 12-5
+::::{prf:example}
+:label: example-12-5
+:enumerator: 12-5
 
 A particle of mass $m$ moves along a bent wire. The shape of the wire can be described with the equation $y = ax^{4}$. (Note that the wire equation represents the path the particle can move along.) **What is the equation of motion for the particle?**
 
@@ -764,7 +760,7 @@ For more information: [Wikipedia webpage on MHD](https://en.wikipedia.org/wiki/M
 (sec-12-7)=
 ## 12.7 Summary on the Lagrange Method
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 We have shown that the Lagrange method involves two main steps. First, you define the Lagrangian:
 
@@ -778,11 +774,7 @@ $$
 \frac{\mathrm{d}}{\mathrm{d}t} \Bigg(\frac{\partial L}{\partial \dot{x}} \Bigg) = \frac{\partial L}{\partial x}
 $$
 
-::::
-
 <!-- Source PDF page 272; printed label 263. -->
-
-::::{admonition} Continued
 
 The Euler-Lagrange equations and the Lagrangian hold under very general circumstances. You can apply these equations to n-dimensional systems (e.g., you do not need to be restricted to 3 dimensions). Such $n$-dimensional systems are often described in Euclidean space. In broad terms, you can express the Euler-Lagrange equations as:
 
@@ -806,7 +798,7 @@ where $x_{i}$ represents a coordinate (and these do not need to be Cartesian coo
 
 ::::
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Lagrangian: Euler-Lagrange Equation:**
 
@@ -830,33 +822,39 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-12-1)=
-
-::::{admonition} Practice Problem 12-1
+::::{exercise}
+:label: problem-12-1
+:enumerator: 12-1
 
 Use the Euler-Lagrange method to find the differential equation of motion for a vertical spring and confirm you get the same answer as [Chapter 3](#ch-3).
 
+[Solution in Appendix C](#solution-12-1)
+
 ::::
 
-(problem-12-2)=
-
-::::{admonition} Practice Problem 12-2
+::::{exercise}
+:label: problem-12-2
+:enumerator: 12-2
 
 Use the Euler-Lagrange method to find the differential equation for a physical pendulum that is constructed from a rod of length $L$ and mass $M$ that is pivoted at one end. Confirm that you get the same answer as [Chapter 7](#ch-7).
 
+[Solution in Appendix C](#solution-12-2)
+
 ::::
 
-(problem-12-3)=
-
-::::{admonition} Practice Problem 12-3
+::::{exercise}
+:label: problem-12-3
+:enumerator: 12-3
 
 A mass $M$ sits at the top of a frictionless incline of angle $\theta$ and slides down the plane. Use the Euler-Lagrange equations to find the differential equation of motion.
 
+[Solution in Appendix C](#solution-12-3)
+
 ::::
 
-(problem-12-4)=
-
-::::{admonition} Practice Problem 12-4
+::::{exercise}
+:label: problem-12-4
+:enumerator: 12-4
 
 An ideal string is wrapped around a disk of mass $M$ and radius $R$ so that it unwinds as the disk falls. If the moment of inertia of the disk is $\frac{1}{2} MR^{2}$, what is the Lagrangian for this motion? Assume that the disk moves without slipping and only gravity affects this system. Assume $U$ = 0 at $y$ = 0.
 
@@ -869,21 +867,25 @@ An ideal string is wrapped around a disk of mass $M$ and radius $R$ so that it u
 Figure for [Problem 12-4](#problem-12-4).
 :::
 
+[Solution in Appendix C](#solution-12-4)
+
 ::::
 
 <!-- Source PDF page 274; printed label 265. -->
 
-(problem-12-5)=
-
-::::{admonition} Practice Problem 12-5
+::::{exercise}
+:label: problem-12-5
+:enumerator: 12-5
 
 Two identical blocks of mass $m$ are connected by an ideal rope. One block is placed on a smooth horizontal table and the other block hangs over the edge. When the second hanging block is released, it pulls on the first block. Find the Euler-Lagrange equations while the first block remains on the table. Assume $U$ = 0 at the height of the table.
 
+[Solution in Appendix C](#solution-12-5)
+
 ::::
 
-(problem-12-6)=
-
-::::{admonition} Practice Problem 12-6
+::::{exercise}
+:label: problem-12-6
+:enumerator: 12-6
 
 A block of mass $m$ is attached to a spring with constant $k$ on a frictionless incline as shown in the figure. Let $x$ be the block’s displacement from equilibrium.
 
@@ -902,11 +904,13 @@ c) Find the Lagrangian, derive the Euler–Lagrange equation, and give the gener
 Figure for [Problem 12-6](#problem-12-6).
 :::
 
+[Solution in Appendix C](#solution-12-6)
+
 ::::
 
-(problem-12-7)=
-
-::::{admonition} Practice Problem 12-7
+::::{exercise}
+:label: problem-12-7
+:enumerator: 12-7
 
 Two masses are joined by an ideal rope across an ideal pulley as shown. Mass $M_{2}$ hangs over the edge and mass $M_{1}$ sits on a frictionless incline. Use the Euler-Lagrange equations to find the differential equation of motion.
 
@@ -919,13 +923,15 @@ Two masses are joined by an ideal rope across an ideal pulley as shown. Mass $M_
 Figure for [Problem 12-7](#problem-12-7).
 :::
 
+[Solution in Appendix C](#solution-12-7)
+
 ::::
 
 <!-- Source PDF page 275; printed label 266. -->
 
-(problem-12-8)=
-
-::::{admonition} Practice Problem 12-8
+::::{exercise}
+:label: problem-12-8
+:enumerator: 12-8
 
 A thin uniform disk of mass $M$ and radius $R$ swings in its plane about a pivot a distance $s=R/2$ from its center of mass. Let $\theta$ be the angle measured from the stable hanging position.
 
@@ -942,11 +948,13 @@ b) Apply the Euler–Lagrange equation to find the equation of motion for arbitr
 Figure for [Problem 12-8](#problem-12-8).
 :::
 
+[Solution in Appendix C](#solution-12-8)
+
 ::::
 
-(problem-12-9)=
-
-::::{admonition} Practice Problem 12-9
+::::{exercise}
+:label: problem-12-9
+:enumerator: 12-9
 
 A snowboarder of mass $m$ is sliding on a frictionless half-pipe that has a cycloid shape described by:
 
@@ -967,11 +975,7 @@ c) What is the Lagrangian of the system? Express this in terms of $\theta$ and $
 
 d) Use the Euler-Lagrange equations to find the differential equation of motion. Do not solve this equation.
 
-::::
-
 <!-- Source PDF page 276; printed label 267. -->
-
-::::{admonition} Continued
 
 :::{figure} ../images/figures/figure-12-11.png
 :label: fig-12-11
@@ -982,11 +986,13 @@ d) Use the Euler-Lagrange equations to find the differential equation of motion.
 Figure for [Problem 12-9](#problem-12-9).
 :::
 
+[Solution in Appendix C](#solution-12-9)
+
 ::::
 
-(problem-12-10)=
-
-::::{admonition} Practice Problem 12-10
+::::{exercise}
+:label: problem-12-10
+:enumerator: 12-10
 
 See the figure below. A mass $M$ hangs from a spring that is allowed to expand/contract and rotate. Assume that the potential energy from gravity is zero at the pivot point.
 
@@ -1006,5 +1012,7 @@ d) Use the Lagrange method to find the differential equation of motion for this 
 
 Figure for [Problem 12-10](#problem-12-10).
 :::
+
+[Solution in Appendix C](#solution-12-10)
 
 ::::

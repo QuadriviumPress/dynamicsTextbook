@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 38; printed label 29. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Review Newton’s Laws and their meaning
 
@@ -88,11 +88,7 @@ When you stand on the ground, the ground exerts an upward normal force on you, a
 
 For most “everyday life physics”, Newtonian mechanics applies just fine. Nevertheless, there are cases where Newtonian mechanics breaks down because the assumption of
 
-::::
-
 <!-- Source PDF page 40; printed label 31. -->
-
-::::{admonition} Continued
 
 absolute space or an absolute time is not quite correct. For example, in special relativity, objects moving close to the speed of light do not behave the same way as objects that are moving at much slower speeds. In general relativity, space and time are warped by mass, an effect that cannot be fully explained by Newtonian mechanics. A great example of this is the shape of Mercury’s orbit (it is not elliptical but rosette shaped).
 
@@ -111,9 +107,9 @@ absolute space or an absolute time is not quite correct. For example, in special
 
 Static systems are systems that are not in motion. In this case, the sum of all forces $(\sum \vec{F}$ ) and the sum of all momenta $(\sum \vec{p}$ ) are both zero. Let’s look at a problem for a static system.
 
-(example-2-1)=
-
-:::::{admonition} Sample Problem 2-1
+:::::{prf:example}
+:label: example-2-1
+:enumerator: 2-1
 
 [Figure 2.1](#fig-2-1) shows two masses connected to each other by an ideal pulley. If this system is at rest, **what is the magnitude of the force of friction?**
 
@@ -161,7 +157,7 @@ Combining $T_{1}= T_{2}$ and $T_{2}= M_{2}g$, we can revisit the free-body diagr
 :::{figure} ../images/figures/figure-2-3.png
 :label: fig-2-3
 :enumerator: 2.3
-:alt: Figure 2.3 from the source textbook
+:alt: The first mass experiences weight, normal force, friction and tension. The adjacent triangle resolves its weight parallel and perpendicular to the incline.
 :width: 279px
 
 Left: Free-body diagram of $M_{1}$ with $T_{1}= T_{2}= M_{2}g$. Right: Vector diagram for the gravitational force on $M_{1}$.
@@ -267,9 +263,9 @@ The key to free-body diagrams (FBDs) for Atwood machines is to remember that eve
 
 The simplest case for Newton’s laws is a system with constant acceleration and constant mass such that the net force is also constant $(\sum \vec{F} = m\vec{a}$ = constant).
 
-(example-2-2)=
-
-::::{admonition} Sample Problem 2-2
+::::{prf:example}
+:label: example-2-2
+:enumerator: 2-2
 
 A person of height $r_{0}$ throws a ball at an angle of $\theta$ upwards from the ground with an initial speed of $v_{0}$. **What is the maximum height that the ball reaches? How far does the ball travel horizontally when it hits the ground?**
 
@@ -446,11 +442,7 @@ $$
 
 where $V$ and $\tau$ are dummy variables to represent the velocity at a later time (we use dummy variables to avoid overlap with $v$ and $t$ in the integrand). Note that the definite
 
-::::
-
 <!-- Source PDF page 49; printed label 40. -->
-
-::::{admonition} Continued
 
 integral contains the initial conditions (in the lower bounds), so solving this equation will give you the full equation for velocity without needing to solve for a constant of integration. We will show examples of *both* cases in this textbook. See the [online repository](https://github.com/QuadriviumPress/dynamicsTextbook/blob/main/video_links.md) for a video that directly compares these cases.
 
@@ -595,9 +587,9 @@ There are other ways that force can be proportional to velocity. Let’s look at
 
 <!-- Source PDF page 52; printed label 43. -->
 
-(example-2-3)=
-
-::::{admonition} Sample Problem 2-3
+::::{prf:example}
+:label: example-2-3
+:enumerator: 2-3
 
 A metal block of mass $m$ slides on a horizontal surface that has a layer of heavy oil so that the block experiences a viscous force that varies as the $3/2$ power of the speed, that is, $F(v) = -bmv^{3/2}$; here $b$ is a positive constant. Let the initial speed of the block be $v_{0}$ at $x$ = 0. **What limiting distance does the block approach as its speed tends to zero? Express your answer in terms of the given parameters.**
 
@@ -635,11 +627,7 @@ $$
 \frac{\mathrm{d}v}{\mathrm{d}t} = \frac{\mathrm{d}v}{\mathrm{d}x} \frac{\mathrm{d}x}{\mathrm{d}t} = v \frac{\mathrm{d}v}{\mathrm{d}x}.
 $$
 
-::::
-
 <!-- Source PDF page 53; printed label 44. -->
-
-::::{admonition} Continued
 
 A way to think of the chain rule for derivatives is to think in terms of finite changes in a function like $\Delta x$. That is,
 
@@ -702,7 +690,7 @@ Parachutes are used for other purposes as well, like slowing a race car down qui
 (sec-2-7)=
 ## 2.7 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This section is about Newton’s three laws and their application to solve physics problems. The key laws covered in this section are the second law,
 
@@ -736,7 +724,7 @@ before attempting any problems.
 
 ::::
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Newton’s second law and Newton’s third law:**
 
@@ -762,9 +750,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-2-1)=
-
-::::{admonition} Practice Problem 2-1
+::::{exercise}
+:label: problem-2-1
+:enumerator: 2-1
 
 Two masses, $m_1$ and $m_2$, are attached by a massless string that passes over a pulley of mass $m_p$ as shown. An upward external force $F$ lifts the pulley with constant upward acceleration $a_F$. Write the translational equations for both masses and the pulley. Allow the tensions on the two sides of the pulley to differ.
 
@@ -777,19 +765,23 @@ Two masses, $m_1$ and $m_2$, are attached by a massless string that passes over 
 Figure for problem 2-1.
 :::
 
+[Solution in Appendix C](#solution-2-1)
+
 ::::
 
-(problem-2-2)=
-
-::::{admonition} Practice Problem 2-2
+::::{exercise}
+:label: problem-2-2
+:enumerator: 2-2
 
 Your friend is at the edge of a roof at height $h$, a horizontal distance $d$ from you. You launch an object from height $y_0$ at a fixed angle $\theta$ above the horizontal toward the roof. Neglect air resistance. What initial speed brings the object to your friend's position, and under what condition is that trajectory possible?
 
+[Solution in Appendix C](#solution-2-2)
+
 ::::
 
-(problem-2-3)=
-
-::::{admonition} Practice Problem 2-3
+::::{exercise}
+:label: problem-2-3
+:enumerator: 2-3
 
 For each case, plot the position, velocity, and acceleration for the first three seconds of motion or until impact, whichever comes first. Example codes for Python are provided in the [online repository](https://github.com/QuadriviumPress/dynamicsTextbook/tree/main/py_notebooks).
 
@@ -799,21 +791,25 @@ b) A projectile launched with an initial speed of 10 m $\mathrm{s}^{-1}$ at an a
 
 c) A particle accelerates such that $a = 4e^{-2t}$, where all quantities are unitless. Assume initial conditions of $v_{0}$ = 5 and $x_{0}$ = 3.
 
+[Solution in Appendix C](#solution-2-3)
+
 ::::
 
 <!-- Source PDF page 57; printed label 48. -->
 
-(problem-2-4)=
-
-::::{admonition} Practice Problem 2-4
+::::{exercise}
+:label: problem-2-4
+:enumerator: 2-4
 
 A particle of mass $m$ is moving in one dimension under the influence of a force, $F = F_{0}- \alpha t^{2}$, where $\alpha$ and $F_{0}$ are positive constants. At time $t$ = 0, the initial velocity is $v_{0}$. Find the equation of $v(t)$.
 
+[Solution in Appendix C](#solution-2-4)
+
 ::::
 
-(problem-2-5)=
-
-::::{admonition} Practice Problem 2-5
+::::{exercise}
+:label: problem-2-5
+:enumerator: 2-5
 
 A particle of mass $m$ experiences a force of $F = -kmvx$, where $k$ is a positive constant, $v$ is the velocity, and $x$ is the position. The system starts with $x$ = 0 and $v = v_{0}$.
 
@@ -825,11 +821,13 @@ $$
 \int \frac{\mathrm{d}x}{a^{2}- x^{2}} = \frac{1}{2a} \ln \bigg(\frac{a + x}{a - x} \bigg)
 $$
 
+[Solution in Appendix C](#solution-2-5)
+
 ::::
 
-(problem-2-6)=
-
-::::{admonition} Practice Problem 2-6
+::::{exercise}
+:label: problem-2-6
+:enumerator: 2-6
 
 An alien parachutist of mass $m$ begins to fall from height $h$ with zero initial vertical velocity. Let $y$ be height above the surface and $v=\dot y$. The vertical drag force is $F_{\mathrm{drag}}=-bmv$, with $b>0$. Treat $g$ as constant.
 
@@ -839,13 +837,15 @@ b) What is the terminal velocity? Hint: Terminal velocity is when the velocity r
 
 c) Find an equation for $y(t)$, the height of the alien after they jump from the plane.
 
+[Solution in Appendix C](#solution-2-6)
+
 ::::
 
 <!-- Source PDF page 58; printed label 49. -->
 
-(problem-2-7)=
-
-::::{admonition} Practice Problem 2-7
+::::{exercise}
+:label: problem-2-7
+:enumerator: 2-7
 
 See figure below. A heavy block of mass $M$ needs to be pulled across a surface with a constant velocity. The coefficient of friction between the block and the surface is $\mu$.
 
@@ -864,11 +864,13 @@ c) What is the minimum force required to move the block across the surface?
 Figure for problem 2-7.
 :::
 
+[Solution in Appendix C](#solution-2-7)
+
 ::::
 
-(problem-2-8)=
-
-::::{admonition} Practice Problem 2-8
+::::{exercise}
+:label: problem-2-8
+:enumerator: 2-8
 
 See figure below. A spherical ball of mass $m$ and radius $R$ is dropped into a vat of liquid as shown in the figure. As the ball sinks to the bottom of the vat, it experiences a viscous force of $\vec{F}_{v}= -\alpha \vec{v}$, where $\alpha$ is a constant, and a buoyancy force of magnitude $F_{b}= \rho Vg$, where $\rho$ is the density of the liquid (constant), $V$ is the volume of the ball (constant), and $g$ is the acceleration due to gravity.
 
@@ -893,13 +895,15 @@ d) Consider the limit where $t \rightarrow \infty$. What is the velocity at such
 Figure for problem 2-8.
 :::
 
+[Solution in Appendix C](#solution-2-8)
+
 ::::
 
 <!-- Source PDF page 59; printed label 50. -->
 
-(problem-2-9)=
-
-::::{admonition} Practice Problem 2-9
+::::{exercise}
+:label: problem-2-9
+:enumerator: 2-9
 
 Two blocks are sitting on top of each other on a frictionless surface. The top block has a mass $m_{1}$ and the bottom block has a mass $m_{2}$. The coefficient of kinetic friction between the two blocks is $\mu$. At $t = 0, m_{1}$ is moving with a speed of $v_{0}$ relative to $m_{2}$, and $m_{2}$ is at rest relative to the frictionless surface. After a certain time, $t = t_{r}, m_{1}$ will be at rest with respect to $m_{2}$ (e.g., the two blocks are traveling at the same velocity).
 
@@ -918,13 +922,15 @@ c) Find the velocity of $m_{1}$ and $m_{2}$ at $t = t_{r}$.
 Figure for [Problem 2-9](#problem-2-9).
 :::
 
+[Solution in Appendix C](#solution-2-9)
+
 ::::
 
 <!-- Source PDF page 60; printed label 51. -->
 
-(problem-2-10)=
-
-::::{admonition} Practice Problem 2-10
+::::{exercise}
+:label: problem-2-10
+:enumerator: 2-10
 
 A double Atwood machine has three masses $M_{1}$, $M_{2}$, and $M_{3}$, where $M$ is a mass scale. Assume $M_{1}= 2M$, $M_{2}= 3M$, and $M_{3}= M$ (the upper mass labeled $M$ in [Figure 2.4](#fig-2-4) is $M_{3}$ here).
 
@@ -944,5 +950,7 @@ d) Find the acceleration of $M_{2}$.
 
 The double Atwood machine for [Problem 2-10](#problem-2-10).
 :::
+
+[Solution in Appendix C](#solution-2-10)
 
 ::::

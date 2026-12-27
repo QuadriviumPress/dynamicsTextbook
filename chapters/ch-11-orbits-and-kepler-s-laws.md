@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 237; printed label 228. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Introduction to ellipses and elliptical orbits
 
@@ -46,7 +46,7 @@ A good example of a [hyperbolic orbit](https://solarsystem.nasa.gov/asteroids-co
 :::{figure} ../images/figures/figure-11-1.png
 :label: fig-11-1
 :enumerator: 11.1
-:alt: Figure 11.1 from the source textbook
+:alt: The major axis passes through both foci. A point on the ellipse is joined to each focus, and the angle at the right focus is marked.
 :width: 351px
 
 Schematic of an ellipse. The center is shown by a black dot and the two foci are shown as red dots. The semi-major axis $(a)$ and semi-minor axis $(b)$ are also labeled. The two foci are each a distance $\varepsilon a$ from the center, where $\varepsilon$ is the eccentricity. The distances from the two foci ($r_{1}$ and $r_{2}$) to any position on the ellipse sum to a constant, $r_{1}+ r_{2}$ = constant.
@@ -278,9 +278,9 @@ r_{a}= \frac{r_{c}}{1 - \varepsilon}
 
 For $\varepsilon \ge 1$, the orbit is unbound. These are hyperbolic orbits $(\varepsilon>1)$ or parabolic orbits $(\varepsilon=1)$. Holding $L$ fixed holds $r_c=L^2/(m\gamma)$ fixed. In this limit, as $\varepsilon$ approaches 1 from below, the apocenter distance $r_a=r_c/(1-\varepsilon)$ diverges and the orbit approaches a parabola.
 
-(example-11-1)=
-
-::::{admonition} Sample Problem 11-1
+::::{prf:example}
+:label: example-11-1
+:enumerator: 11-1
 
 A satellite of mass $m$ orbits Earth in a circle of radius $r_0$. A brief engine burn gives it a radial velocity change $u$, with negligible change in position and mass during the burn. **a) How does the satellite's energy change? b) How does the new orbit depend on $|u|$?**
 
@@ -474,9 +474,9 @@ $$
 
 Here we will look at a few problems that apply Kepler’s Laws.
 
-(example-11-2)=
-
-::::{admonition} Sample Problem 11-2
+::::{prf:example}
+:label: example-11-2
+:enumerator: 11-2
 
 Halley’s comet has a period of 75 years. **What is its semi-major axis in au?** The unit of “au” is the “Astronomical Unit” and represents the distance between the Earth and the Sun (roughly 150 million km).
 
@@ -552,9 +552,9 @@ Scaling relations, like the one used in this question, can be extremely useful. 
 
 ::::
 
-(example-11-3)=
-
-::::{admonition} Sample Problem 11-3
+::::{prf:example}
+:label: example-11-3
+:enumerator: 11-3
 
 Halley’s comet has an eccentricity of $\varepsilon = 0.967$. **What are the perihelion and aphelion distances and how fast is the comet traveling at those positions?**
 
@@ -578,11 +578,7 @@ $$
 
 which is a constant. We can also relate $L$ to the equivalent radius for a circular orbit, $r_{c}$, and we can relate $r_{c}$ to the perihelion and aphelion distances.
 
-::::
-
 <!-- Source PDF page 250; printed label 241. -->
-
-::::{admonition} Continued
 
 $$
 \begin{aligned}
@@ -644,7 +640,7 @@ For more information: [The DART Mission Website](https://dart.jhuapl.edu/Mission
 (sec-11-6)=
 ## 11.6 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter expands on orbits from [Chapter 10](#ch-10), describing and defining the geometric shapes and physics of elliptical orbits. Ellipses are elongated circles of semi-major axis $a$, semi-minor axis $b$, and eccentricity $\varepsilon$. Mathematically, these shapes are defined as:
 
@@ -668,11 +664,7 @@ $$
 
 For a system with only gravity acting, we derived the orbit equation in terms of the
 
-::::
-
 <!-- Source PDF page 252; printed label 243. -->
-
-::::{admonition} Continued
 
 angular momentum $L$ and total energy $E$,
 
@@ -704,7 +696,7 @@ A useful technique when applying Kepler’s third law is to use scaling relation
 
 <!-- Source PDF page 253; printed label 244. -->
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Eccentricity:**
 
@@ -748,9 +740,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-11-1)=
-
-::::{admonition} Practice Problem 11-1
+::::{exercise}
+:label: problem-11-1
+:enumerator: 11-1
 
 Find the eccentricities of the orbits of the following Solar System objects, given their aphelion and perihelion distances.
 
@@ -762,87 +754,107 @@ c) Halley’s comet: aphelion = 35.14 au, perihelion = 0.59278 au
 
 d) Quaoar: aphelion = 45.488 au, perihelion = 41.900 au
 
+[Solution in Appendix C](#solution-11-1)
+
 ::::
 
-(problem-11-2)=
-
-::::{admonition} Practice Problem 11-2
+::::{exercise}
+:label: problem-11-2
+:enumerator: 11-2
 
 Find the orbital periods for the Solar System objects in [Problem 11-1](#problem-11-1).
 
+[Solution in Appendix C](#solution-11-2)
+
 ::::
 
-(problem-11-3)=
-
-::::{admonition} Practice Problem 11-3
+::::{exercise}
+:label: problem-11-3
+:enumerator: 11-3
 
 How much faster is Mercury at perihelion than aphelion? Use the values given in [Problem 11-1](#problem-11-1).
 
+[Solution in Appendix C](#solution-11-3)
+
 ::::
 
-(problem-11-4)=
-
-::::{admonition} Practice Problem 11-4
+::::{exercise}
+:label: problem-11-4
+:enumerator: 11-4
 
 Two planets $(A$ and $B)$ orbit the same star. Planet $A$ has an orbital period of 45 years and Planet $B$ has a period of 100 years. With careful observations, the semi-major axis of Planet $B$ is found to be 26.5 au. What is the semi-major axis of Planet $A$?
 
+[Solution in Appendix C](#solution-11-4)
+
 ::::
 
-(problem-11-5)=
-
-::::{admonition} Practice Problem 11-5
+::::{exercise}
+:label: problem-11-5
+:enumerator: 11-5
 
 A rogue asteroid collides with Saturn’s moon Mimas and knocks Mimas into a new orbit that is exactly twice its old period of $22.5^{h}$. Knowing its previous semi-major axis was $1.855 \times 10^{5}$ km, find the semi-major axis of its new orbit.
+
+[Solution in Appendix C](#solution-11-5)
 
 ::::
 
 <!-- Source PDF page 255; printed label 246. -->
 
-(problem-11-6)=
-
-::::{admonition} Practice Problem 11-6
+::::{exercise}
+:label: problem-11-6
+:enumerator: 11-6
 
 Tau Ceti is a star approximately 11.9 light years from Earth and is known to have a planetary system. One of its planets, Tau Ceti-e, has an orbit with a semi-major axis $\approx 0.538$ au and period $\approx 162.9$ days. Use this information to estimate the mass of Tau Ceti.
 
+[Solution in Appendix C](#solution-11-6)
+
 ::::
 
-(problem-11-7)=
-
-::::{admonition} Practice Problem 11-7
+::::{exercise}
+:label: problem-11-7
+:enumerator: 11-7
 
 What is the speed of a satellite in circular orbit around the Earth with a radius of orbit of $R_{s}$?
 
+[Solution in Appendix C](#solution-11-7)
+
 ::::
 
-(problem-11-8)=
-
-::::{admonition} Practice Problem 11-8
+::::{exercise}
+:label: problem-11-8
+:enumerator: 11-8
 
 A star orbits the central black hole of a galaxy in an elliptical orbit with $a$ = 650 au. If the star takes 15 years to complete one orbit, what is the mass of the central black hole relative to the Sun’s mass?
 
+[Solution in Appendix C](#solution-11-8)
+
 ::::
 
-(problem-11-9)=
-
-::::{admonition} Practice Problem 11-9
+::::{exercise}
+:label: problem-11-9
+:enumerator: 11-9
 
 A satellite is orbiting the Earth in an elliptical orbit. If the eccentricity is $\varepsilon = 0.4$ and its speed at apogee is $v_{0}$, what is the speed at perigee?
 
+[Solution in Appendix C](#solution-11-9)
+
 ::::
 
-(problem-11-10)=
-
-::::{admonition} Practice Problem 11-10
+::::{exercise}
+:label: problem-11-10
+:enumerator: 11-10
 
 A satellite has an elliptical orbit where it is 250km above the Earth’s surface at perigee and it is traveling at a speed of 8km $\mathrm{s}^{-1}$ at perigee. How high above the Earth’s surface is this satellite at apogee? Hint: You can assume the Earth’s radius is 6370km and the mass of the Earth is $5.97 \times 10^{24}\mathrm{kg}$.
+
+[Solution in Appendix C](#solution-11-10)
 
 ::::
 
 <!-- Source PDF page 256; printed label 247. -->
 
-(problem-11-11)=
-
-::::{admonition} Practice Problem 11-11
+::::{exercise}
+:label: problem-11-11
+:enumerator: 11-11
 
 A comet orbits the Sun with eccentricity $\varepsilon$ and perihelion distance $p$. Assume Earth has a circular orbit of radius $R$ in the same plane and that $0<p<R$.
 
@@ -853,5 +865,7 @@ b) For an ellipse with $0<\varepsilon<1$, when are there two crossings of Earth'
 c) What happens if $\varepsilon$ = 0?
 
 d) What happens if $\varepsilon$ = 1?
+
+[Solution in Appendix C](#solution-11-11)
 
 ::::

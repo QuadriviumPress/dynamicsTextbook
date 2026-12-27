@@ -10,6 +10,30 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def present_chapter(text, labels):
+    """Keep the PDF's identifiers and reunite problems split at page breaks."""
+    for title, kind in (("Learning Objectives", "note"), ("Key Takeaways", "important"),
+                        ("Important Equations", "important")):
+        text = text.replace("::::{admonition} " + title, "::::{" + kind + "} " + title)
+
+    def problem(match):
+        label, number, fence, title, body = match.groups()
+        exercise = title == "Practice"
+        kind = "exercise" if exercise else "prf:example"
+        if exercise and "solution-" + number in labels:
+            body += f"[Solution in Appendix C](#solution-{number})\n\n"
+        return f"{fence}{{{kind}}}\n:label: {label}\n:enumerator: {number}\n{body}{fence}"
+
+    # Keep the PDF page comments in the body, including across multiple breaks.
+    split = r"^(:{4,})\n\n(<!-- Source PDF page .* -->)\n\n\1\{admonition\} Continued$"
+    text = re.sub(split, r"\2", text, flags=re.M)
+    return re.sub(
+        r"^\(((?:example|problem)-(\d+-\d+))\)=\n\n(:{4,})\{admonition\} "
+        r"(Sample|Practice) Problem \2\n([\s\S]*?)^\3$",
+        problem, text, flags=re.M,
+    )
+
+
 def link_book(root):
     manifest = json.loads((root / "source/conversion.json").read_text())
     texts = {root / d["file"]: (root / d["file"]).read_text() for d in manifest["documents"]}
@@ -21,7 +45,7 @@ def link_book(root):
         lines = text.splitlines()
         result = []
         for line in lines:
-            match = re.match(r"::::\{(?:admonition|tip)\} (Sample|Practice) Problem (\d+-\d+)", line)
+            match = re.match(r":{4,}\{(?:admonition|tip)\} (Sample|Practice) Problem (\d+-\d+)", line)
             solution = re.match(r"\*\*Problem (\d+-\d+):\*\*", line) if path.name.startswith("app-c-") else None
             label = None
             if match:
@@ -70,6 +94,8 @@ def link_book(root):
                 target = "problem-" + number
                 return match[0] + (f" [Question](#{target})" if target in labels else "")
             text = re.sub(r"^\*\*Problem (\d+-\d+):\*\*$(?!\s*\[Question\])", question_link, text, flags=re.M)
+        if path.parent.name == "chapters":
+            text = present_chapter(text, labels)
         path.write_text(text)
     return len(labels)
 

@@ -29,6 +29,7 @@ from fontTools.svgLib.path import parse_path
 import mathtext
 
 ROOT = Path(__file__).resolve().parents[1]
+FIGURE_ALT = json.loads((ROOT / "scripts/figure-alt.json").read_text(encoding="utf-8"))
 PDF = ROOT / "tex/phys206_f25_textbook.pdf"
 SVG = "http://www.w3.org/2000/svg"
 XLINK = "http://www.w3.org/1999/xlink"
@@ -533,7 +534,7 @@ class Page:
             # include any overlaid labels while preserving source proportions.
             self.page.get_pixmap(matrix=pymupdf.Matrix(2.5, 2.5), clip=box, alpha=False).save(path)
             self.assets.append(name)
-            desc = self.description_near(box)
+            desc = FIGURE_ALT.get(path.name) or self.description_near(box)
             width = min(650, round(box.width * 1.4))
             if cap:
                 excluded.update(id(c) for c in cap["chars"])

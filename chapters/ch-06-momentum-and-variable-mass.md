@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 122; printed label 113. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Review linear momentum and momentum conservation
 
@@ -258,9 +258,9 @@ $$
 
 If $M \gg m$, then $v$ is small relative to $u$. If $M \ll m$, then $v \approx u$.
 
-(example-6-1)=
-
-::::{admonition} Sample Problem 6-1
+::::{prf:example}
+:label: example-6-1
+:enumerator: 6-1
 
 Two particles of equal mass $m$ and identical speeds $u$ collide and stick. The first particle initially moves at an angle of $\theta _{1}$ above the horizontal and the second particle initially moves at an angle of $\theta _{2}$ below the horizontal. If both $\theta _{1}$ and $\theta _{2}$ are $< 90^{\circ}$, **what is the final velocity of the system after collision?**
 
@@ -375,9 +375,9 @@ For some nice examples of elastic-like collisions, here are videos showing [Newt
 
 <!-- Source PDF page 129; printed label 120. -->
 
-(example-6-2)=
-
-::::{admonition} Sample Problem 6-2
+::::{prf:example}
+:label: example-6-2
+:enumerator: 6-2
 
 Consider two balls moving toward each other on the $x$-axis as shown in [Figure 6.4](#fig-6-4). The first ball has a mass of $m_{1}$ and is moving at $v_{1,i}$, and the second ball has a mass of $m_{2}$ and is moving at a speed of $v_{2,i}$. After collision, $m_{1}$ is moving at $v_{1,f}$ and $m_{2}$ is moving at $v_{2,f}$. **Find equations for the final speeds in terms of the initial parameters?**
 
@@ -431,11 +431,7 @@ Now we have two equations and two unknowns and can solve the problem. To make th
 m_{1}(v_{1,i}- v_{1,f}) = m_{2}(v_{2,f}- v_{2,i})
 ```
 
-::::
-
 <!-- Source PDF page 130; printed label 121. -->
-
-::::{admonition} Continued
 
 Similarly, we can re-arrange Equation 6.8 as
 
@@ -593,7 +589,7 @@ It can also be useful to consider a coordinate system relative to the center of 
 :::{figure} ../images/figures/figure-6-5.png
 :label: fig-6-5
 :enumerator: 6.5
-:alt: Figure 6.5 from the source textbook
+:alt: The center-of-mass frame moves with velocity u relative to a stationary frame. Its axes remain parallel to the stationary axes.
 :width: 260px
 
 Comparison between a stationary observer coordinate system $(S)$ and a center-of-mass coordinate system $(S ^{\prime })$. An irregular object is moving in the stationary frame. The center of mass $(cm)$ of this object has a speed $\vec{u}$ relative to the stationary frame. The $S ^{\prime }$ frame is fixed relative to the center of mass and moves with it (such that the object would be stationary in the center-of-mass frame).
@@ -607,9 +603,9 @@ $$
 
 This equation implies that the total momentum must be conserved in both frames because the final and initial momenta are shifted by a constant amount $(\vec{u})$. This case is true if there are no external forces (only internal forces) and no acceleration.
 
-(example-6-3)=
-
-::::{admonition} Sample Problem 6-3
+::::{prf:example}
+:label: example-6-3
+:enumerator: 6-3
 
 Let’s look at an inelastic collision question. [Figure 6.6](#fig-6-6) shows an inelastic collision between two particles, $m$, and $M$. The particle $m$ is moving toward $M$ with a velocity of $\vec{u}$ and $M$ is at rest. After collision, the combined mass is moving at a velocity $\vec{v}$. **Find the final velocity** $v$ **of the** $M + m$ **system.**
 
@@ -716,9 +712,9 @@ $$
 
 but that expression is not the general thrust equation for an open system that gains or loses mass. The correct treatment tracks the relative velocity of the ejected or accreted mass (developed for rockets later in this section). You recover $\sum \vec{F} = m\vec{a}$ if the mass is constant $(\dot{m}$ = 0). A special case where $\sum\vec{F} = (\mathrm{d}m/\mathrm{d}t)\vec{v} + m\vec{a}$ does apply is when mass joins the system from rest (relative velocity $-\vec{v}$), as in the rope example below.
 
-(example-6-4)=
-
-::::{admonition} Sample Problem 6-4
+::::{prf:example}
+:label: example-6-4
+:enumerator: 6-4
 
 A rope with a linear mass density of $\lambda$ (in kg $\mathrm{m}^{-1})$ and length $L$ is coiled in a heap on the floor. You grab one end of the rope and pull it up at a constant speed of $v$. **What is the force as a function of height** $y$ **that you must apply to raise the rope?**
 
@@ -732,11 +728,7 @@ $$
 \sum \vec{F} = \Bigg(\frac{\mathrm{d}m}{\mathrm{d}t} \Bigg)\vec{v} + m\Bigg(\frac{\mathrm{d}\vec{v}}{\mathrm{d}t} \Bigg) = \Bigg(\frac{\mathrm{d}m}{\mathrm{d}t} \Bigg)\vec{v}
 $$
 
-::::
-
 <!-- Source PDF page 136; printed label 127. -->
-
-::::{admonition} Continued
 
 There are only two forces acting on the system, the external force from you lifting the rope and gravity, both of which are being applied along the $y$-axis:
 
@@ -800,9 +792,9 @@ $$
 
 A classic variable mass problem is a rocket (or car or airplane) using fuel. These objects lose mass with time, which will affect their momentum.
 
-(example-6-5)=
-
-::::{admonition} Sample Problem 6-5
+::::{prf:example}
+:label: example-6-5
+:enumerator: 6-5
 
 A rocket has an initial mass of $M$ before launch. To move the rocket, its engines burn fuel at a constant rate and expel the gases from the back at a speed of $v_{ex}$ relative to the speed of the rocket. Ignoring gravity and drag, **find the speed** $v_{f}$ **when the rocket mass has decreased from its initial mass to a mass of** $M_{f}$.**
 
@@ -899,7 +891,7 @@ Let’s Talk Science has [a nice introduction to momentum and billiards](https:/
 (sec-6-7)=
 ## 6.7 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter describes linear momentum for systems of particles in more detail. Linear momentum is defined as $\vec{p} = m\vec{v}$. For a system with only internal forces, the total linear momentum is conserved.
 
@@ -935,7 +927,7 @@ Large or complex systems of particles can be simplified to a single giant partic
 
 <!-- Source PDF page 141; printed label 132. -->
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Linear Momentum:**
 
@@ -1002,9 +994,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-6-1)=
-
-::::{admonition} Practice Problem 6-1
+::::{exercise}
+:label: problem-6-1
+:enumerator: 6-1
 
 Three identical particles are moving as follows:
 
@@ -1016,11 +1008,13 @@ Particle 3: $\hat{\imath} + \hat{\jmath} + \hat{k}$
 
 All values are in SI units. What is the center-of-mass velocity $v_{cm}$ of this system?
 
+[Solution in Appendix C](#solution-6-1)
+
 ::::
 
-(problem-6-2)=
-
-::::{admonition} Practice Problem 6-2
+::::{exercise}
+:label: problem-6-2
+:enumerator: 6-2
 
 A particle with mass $M_{1}$ and velocity $v_{1}\hat{\imath}$ collides with a particle of mass $M_{2}$, initially at rest.
 
@@ -1028,11 +1022,13 @@ a) After the collision, $M_{1}$ is at rest. What is the velocity of $M_{2}$?
 
 b) After collision, the two particles stick together and continue in the same direction. What is their velocity?
 
+[Solution in Appendix C](#solution-6-2)
+
 ::::
 
-(problem-6-3)=
-
-::::{admonition} Practice Problem 6-3
+::::{exercise}
+:label: problem-6-3
+:enumerator: 6-3
 
 Two particles of mass $M_{1}$ and $M_{2}$ collide. Before the collision, the first particle has a speed of $v_{1}= 4\hat{\imath} - 3\hat{\jmath}$ and the second particle has a speed of $v_{2}= 4\hat{\imath} + 3\hat{\jmath}$.
 
@@ -1040,13 +1036,15 @@ a) If both particles have the same mass, what is the speed of $M_{1}$ if $M_{2}$
 
 b) Consider that $M_{2}= 2M_{1}$ and the collision is instead perfectly inelastic (particles stick together). What is their new velocity?
 
+[Solution in Appendix C](#solution-6-3)
+
 ::::
 
 <!-- Source PDF page 143; printed label 134. -->
 
-(problem-6-4)=
-
-::::{admonition} Practice Problem 6-4
+::::{exercise}
+:label: problem-6-4
+:enumerator: 6-4
 
 A student is late running from Dupuis Hall to Stirling Hall. As they run past the speedometer on University Ave, they notice that they are running at 18 km/h. They then run into another student who is waiting for the bus. (Assume that the running student weighs 65 kg).
 
@@ -1054,27 +1052,33 @@ a) What is the impulse required for the student waiting for the bus to stop the 
 
 b) If this impulse is delivered to the student in 0.20 seconds, then what is the magnitude of the force acting between the stationary student and the running student?
 
+[Solution in Appendix C](#solution-6-4)
+
 ::::
 
-(problem-6-5)=
-
-::::{admonition} Practice Problem 6-5
+::::{exercise}
+:label: problem-6-5
+:enumerator: 6-5
 
 A bullet traveling at a velocity of $v\hat{\imath}$ is shot through a stationary block of wood head-on. When it emerges from the other side, the bullet has lost half its speed. If the block has a mass of $M$ and the bullet has a mass of $m$, what is the velocity of the block of wood after the bullet emerges? Assume the block loses no mass and the external horizontal impulse during the collision is negligible.
 
+[Solution in Appendix C](#solution-6-5)
+
 ::::
 
-(problem-6-6)=
-
-::::{admonition} Practice Problem 6-6
+::::{exercise}
+:label: problem-6-6
+:enumerator: 6-6
 
 An artillery shell is launched upwards with a speed of $v_{0}$ at an angle of $\theta$ with respect to the ground. When it reaches its maximum point, the shell explodes into two fragments of equal mass. One of the fragments goes straight up at a speed of $v_{0}/2$. What is the speed of the other fragment?
 
+[Solution in Appendix C](#solution-6-6)
+
 ::::
 
-(problem-6-7)=
-
-::::{admonition} Practice Problem 6-7
+::::{exercise}
+:label: problem-6-7
+:enumerator: 6-7
 
 A Velcro block target of mass $M$ hangs from the cross-bar of a hockey net with an ideal rope of length $L$. Iconic hockey player Wayne Gretzky’s slap-shot fires a puck (covered in Velcro), of mass $m_{p}$ straight into the block target, and the puck becomes stuck to the block. The block is initially at rest and the puck has an initial speed of $v_{0}$. The impact causes the block to oscillate with a maximum angle of $\theta _{\max}$ from the vertical.
 
@@ -1082,11 +1086,7 @@ a) Find the speed of the block at the moment the puck becomes stuck to it.
 
 b) Find the amplitude $(x_{\max})$ of the simple harmonic motion of the block. You can assume that the block is like a point mass at the bottom of the rope.
 
-::::
-
 <!-- Source PDF page 144; printed label 135. -->
-
-::::{admonition} Continued
 
 c) Find the maximum angle, $\theta _{\max}$ from the vertical. You can assume that $\theta _{\max}$ is a small angle.
 
@@ -1101,11 +1101,13 @@ d) Consider the case where $m_{p}$ = 160g, $M$ = 100g, $L = 1.4\mathrm{m}$, and 
 Figure for [Problem 6-7](#problem-6-7).
 :::
 
+[Solution in Appendix C](#solution-6-7)
+
 ::::
 
-(problem-6-8)=
-
-::::{admonition} Practice Problem 6-8
+::::{exercise}
+:label: problem-6-8
+:enumerator: 6-8
 
 On a strange alien planet, Grog builds a four-wheeled wooden car with a vertical board fixed to the front. Starting from rest, Grog throws 0.25 kg rocks horizontally forward at 20 m/s relative to the car. Each rock bounces off the board, leaving it at 5 m/s backward relative to the car immediately after the bounce. Grog ducks and the rock lands behind the car. What is Grog’s speed relative to the ground after 10 rocks have rebounded? Grog has a mass of 70 kg and the car has a mass of 30 kg. Neglect any horizontal impulse from the ground and the mass of the unthrown rocks, apart from the one about to be thrown.
 
@@ -1120,13 +1122,15 @@ Figure for [Problem 6-8](#problem-6-8).
 
 *For an additional challenge, account for the mass of all the unthrown rocks still on board at each step.*
 
+[Solution in Appendix C](#solution-6-8)
+
 ::::
 
 <!-- Source PDF page 145; printed label 136. -->
 
-(problem-6-9)=
-
-::::{admonition} Practice Problem 6-9
+::::{exercise}
+:label: problem-6-9
+:enumerator: 6-9
 
 See the figure below. A mass $m_{1}$ is moving toward a second mass, $m_{2}$, with a speed of $u$. The second mass $m_{2}$ is stationary and connected to a spring (see figure). After $m_{1}$ collides with $m_{2}$, they stick and compress the spring.
 
@@ -1145,11 +1149,13 @@ c) Solve the differential equation of motion to find the maximum compression of 
 Figure for [Problem 6-9](#problem-6-9).
 :::
 
+[Solution in Appendix C](#solution-6-9)
+
 ::::
 
-(problem-6-10)=
-
-::::{admonition} Practice Problem 6-10
+::::{exercise}
+:label: problem-6-10
+:enumerator: 6-10
 
 A car of mass $M$ is moving at an initial speed of $v_{0}$ when it snags a heavy rope sitting in a pile on the road. The rope has a mass density of $\lambda$ (in kg $\mathrm{m}^{-1})$ and length $L$. Assume the rope starts off at rest and only a small piece attaches initially to the car and that the rope does not deform during the motion. Assume there is no friction acting on the rope.
 
@@ -1159,13 +1165,15 @@ b) What is the speed of the car after a length $x$ of rope has uncoiled? Assume 
 
 c) What is the tension in the rope in the piece of rope that is right next to the pile on the ground?
 
+[Solution in Appendix C](#solution-6-10)
+
 ::::
 
 <!-- Source PDF page 146; printed label 137. -->
 
-(problem-6-11)=
-
-::::{admonition} Practice Problem 6-11
+::::{exercise}
+:label: problem-6-11
+:enumerator: 6-11
 
 A rocket ship of mass $M_{0}$ drifts in space with a speed of $v_{0}$. At time $t$ = 0, it drifts into a dust cloud that is stationary. The cloud has a volume density of $\rho$ (in kg $\mathrm{m}^{-3})$ and dust from the cloud sticks to the rocket over its cross-sectional area, $A$.
 
@@ -1174,5 +1182,7 @@ a) Show that the change in mass for the rocket is given by $\mathrm{d}m/\mathrm{
 b) What is the mass of the rocket when it is moving at speed $v$?
 
 c) Solve for $v(t)$. Hint, use Newton’s second law to set up a differential equation in terms of $v$ and $t$.
+
+[Solution in Appendix C](#solution-6-11)
 
 ::::

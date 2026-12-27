@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 216; printed label 207. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Introduction to central forces
 
@@ -332,17 +332,13 @@ $$
 
 So with just the effective potential, we can start to get an idea of the allowed properties in the system. The system energy must be at least equal to the effective potential.
 
-(example-10-1)=
-
-::::{admonition} Sample Problem 10-1
+::::{prf:example}
+:label: example-10-1
+:enumerator: 10-1
 
 A particle of mass $m$, energy $E$, and angular momentum of magnitude $L$ moves in an attractive inverse-cube field $f(r)=-\gamma/r^3$, where $\gamma>0$. **Find the possible radius $r$ at an instant when $\dot r=0$. When does this condition correspond to a turning point, and when can the orbit be circular?**
 
-::::
-
 <!-- Source PDF page 222; printed label 213. -->
-
-::::{admonition} Continued
 
 **Solution**
 
@@ -417,9 +413,9 @@ $$
 
 The effective force has two terms. The first term comes from the angular momentum of the system (the centrifugal potential) and the second term comes from the central force.
 
-(example-10-2)=
-
-::::{admonition} Sample Problem 10-2
+::::{prf:example}
+:label: example-10-2
+:enumerator: 10-2
 
 A modification of Earth’s gravitational field is often described as
 $U(r)=-\dfrac{\gamma}{r}\left(1+\dfrac{\varepsilon}{r^2}\right)$
@@ -516,7 +512,7 @@ If you know the system energy, $E$, you can then solve for how the position chan
 :::{figure} ../images/figures/figure-10-3.png
 :label: fig-10-3
 :enumerator: 10.3
-:alt: Figure 10.3 from the source textbook
+:alt: The gravitational potential rises from large negative values toward zero as separation grows. Shading marks energies above the potential.
 :width: 488px
 
 The allowed energies for a system in a gravitational potential with no angular momentum $(L$ = 0). Blue curve shows the potential from gravity and the shaded in area shows the allowed values of energy.
@@ -545,7 +541,7 @@ At an instant when $\dot r=0$, the velocity is purely transverse because the ang
 :::{figure} ../images/figures/figure-10-4.png
 :label: fig-10-4
 :enumerator: 10.4
-:alt: Figure 10.4 from the source textbook
+:alt: A positive centrifugal term and negative gravitational term combine to give an effective potential with a minimum at finite radius.
 :width: 488px
 
 The effective potential energy for a system moving in a gravitational field. The effective potential is in purple. The potential from gravity is in blue and the centrifugal potential is in red. The functions use arbitrary constants and units for plotting.
@@ -671,9 +667,9 @@ constant, reproduces the orbital solutions discussed in this section. The proper
 
 <!-- Source PDF page 229; printed label 220. -->
 
-(example-10-3)=
-
-::::{admonition} Sample Problem 10-3
+::::{prf:example}
+:label: example-10-3
+:enumerator: 10-3
 
 In [Sample Problem 10-2](#example-10-2), we used a modification of Earth’s gravitational field described
 
@@ -713,11 +709,7 @@ $$
 \end{aligned}
 $$
 
-::::
-
 <!-- Source PDF page 230; printed label 221. -->
-
-::::{admonition} Continued
 
 Let’s use the quadratic equation to solve for $r$.
 
@@ -766,7 +758,7 @@ For more information: NASA’s [basic information page on ‘Oumuamua](https://s
 (sec-10-8)=
 ## 10.8 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter introduces the central forces, which are a class of conservative forces that only have a radial dependence.
 
@@ -808,11 +800,7 @@ If the central force potential is known, one can predict the motion of objects. 
 
 3. $L \neq 0$ and $\dot{r} \neq 0$: There will be a mix of linear and azimuthal motion and $E > U_{eff}$ because $\dot{r}^{2}$ is always positive.
 
-::::
-
 <!-- Source PDF page 233; printed label 224. -->
-
-::::{admonition} Continued
 
 A key central force is gravity. Gravity follows an inverse-square law, and its effective potential has a specific shape with a local minimum that represents a gravitational well where a particle can become bound to the central mass creating the gravitational field. We describe the motion of objects that are bound to the central mass as orbits. The shape of the orbit depends on the amount of energy.
 
@@ -826,7 +814,7 @@ Elliptical orbits are discussed more in [Chapter 11](#ch-11).
 
 ::::
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Central Force:**
 
@@ -892,9 +880,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-10-1)=
-
-::::{admonition} Practice Problem 10-1
+::::{exercise}
+:label: problem-10-1
+:enumerator: 10-1
 
 A particle is under the influence of a central force with a central potential energy defined
 
@@ -907,45 +895,55 @@ $$
 
 where $k_{1}$ and $k_{2}$ are positive constants. Find the vector equation of the force.
 
+[Solution in Appendix C](#solution-10-1)
+
 ::::
 
-(problem-10-2)=
-
-::::{admonition} Practice Problem 10-2
+::::{exercise}
+:label: problem-10-2
+:enumerator: 10-2
 
 What is the effective force on a particle moving under the influence of a central force with a potential of $U(r) = \frac{1}{r^{2}}$. For an angular momentum $L$, find the effective force.
 
+[Solution in Appendix C](#solution-10-2)
+
 ::::
 
-(problem-10-3)=
-
-::::{admonition} Practice Problem 10-3
+::::{exercise}
+:label: problem-10-3
+:enumerator: 10-3
 
 A particle of mass $m$ moves under the influence of a central force with a potential of $U(r) = - \frac{1}{r}$. For an angular momentum $L$, what is the effective potential of a circular orbit? Is this a stable or unstable point?
 
+[Solution in Appendix C](#solution-10-3)
+
 ::::
 
-(problem-10-4)=
-
-::::{admonition} Practice Problem 10-4
+::::{exercise}
+:label: problem-10-4
+:enumerator: 10-4
 
 Plot the effective potential for the case where $U(r) = - \frac{m}{r^{2}}$ using arbitrary values for $m$ and $L$. Adjust the parameters and observe the effect on the curve.
 
+[Solution in Appendix C](#solution-10-4)
+
 ::::
 
-(problem-10-5)=
-
-::::{admonition} Practice Problem 10-5
+::::{exercise}
+:label: problem-10-5
+:enumerator: 10-5
 
 A particle of mass $m$ moves in a circular orbit of radius $R$ under the influence of a central force with a potential of $U(r) = kmr^{4}$, where $k$ is a positive constant. Find its velocity and angular momentum.
+
+[Solution in Appendix C](#solution-10-5)
 
 ::::
 
 <!-- Source PDF page 235; printed label 226. -->
 
-(problem-10-6)=
-
-::::{admonition} Practice Problem 10-6
+::::{exercise}
+:label: problem-10-6
+:enumerator: 10-6
 
 Consider the modification of Earth’s gravitational field described by
 
@@ -955,27 +953,33 @@ $$
 
 where $\gamma$ and $\varepsilon$ are constants. A particle of mass $m$ is in a closed orbit in this gravitational potential with an angular momentum of $L$. What is the effective force associated with the potential?
 
+[Solution in Appendix C](#solution-10-6)
+
 ::::
 
-(problem-10-7)=
-
-::::{admonition} Practice Problem 10-7
+::::{exercise}
+:label: problem-10-7
+:enumerator: 10-7
 
 The planet Mercury is close enough to the Sun that it feels a slight perturbation in its gravitational force. Assume that Mercury feels a central force with the form of $f(r) = - \frac{\gamma}{r^{2}} +\varepsilon r$, where $\gamma$ and $\varepsilon$ are constants. What is the effective potential from this force? (Remember you can have $U$ = 0 at any convenient radius.)
 
+[Solution in Appendix C](#solution-10-7)
+
 ::::
 
-(problem-10-8)=
-
-::::{admonition} Practice Problem 10-8
+::::{exercise}
+:label: problem-10-8
+:enumerator: 10-8
 
 A particle of mass $m$ and angular momentum $L$ moves in a central force field that produces a potential that can be described by $U(r) = -Ae^{-\beta r^{3}}$, where $A$ and $\beta$ are constants. If the particle moves in a circular orbit of radius $r = R$, what is the magnitude of angular momentum necessary to maintain this circular orbit?
 
+[Solution in Appendix C](#solution-10-8)
+
 ::::
 
-(problem-10-9)=
-
-::::{admonition} Practice Problem 10-9
+::::{exercise}
+:label: problem-10-9
+:enumerator: 10-9
 
 A particle of mass $m$ and angular momentum of $L$ experiences a central force that produces a potential of $U(r) = Ar^{2}$, where $A$ is a positive constant.
 
@@ -985,13 +989,15 @@ b) If the system has an angular momentum of $L$ such that it is in a circular or
 
 c) What is the energy of the particle?
 
+[Solution in Appendix C](#solution-10-9)
+
 ::::
 
 <!-- Source PDF page 236; printed label 227. -->
 
-(problem-10-10)=
-
-::::{admonition} Practice Problem 10-10
+::::{exercise}
+:label: problem-10-10
+:enumerator: 10-10
 
 A particle of mass $m$ and angular momentum of $L$ moves in a spiral path of $r = A\theta ^{2}$ under a central force. Assume that $A$ is a positive constant.
 
@@ -1003,11 +1009,13 @@ c) What is the potential energy from the central force?
 
 d) What is the central force function?
 
+[Solution in Appendix C](#solution-10-10)
+
 ::::
 
-(problem-10-11)=
-
-::::{admonition} Practice Problem 10-11
+::::{exercise}
+:label: problem-10-11
+:enumerator: 10-11
 
 A particle of mass $m$ and nonzero angular momentum of magnitude $L$ experiences a central force with potential $U(r)=-A/r^3$, where $A>0$.
 
@@ -1018,5 +1026,7 @@ b) At what radius is the effective potential stationary?
 c) What is the effective potential at this position?
 
 d) Is this a stable or unstable position? How do you know?
+
+[Solution in Appendix C](#solution-10-11)
 
 ::::

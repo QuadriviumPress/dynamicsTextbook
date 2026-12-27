@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 101; printed label 92. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Describe the fictitious forces of a rotating frame
 
@@ -139,9 +139,9 @@ The outward acceleration of the centrifugal force is why laundry sticks to the s
 
 ::::
 
-(example-5-1)=
-
-::::{admonition} Sample Problem 5-1
+::::{prf:example}
+:label: example-5-1
+:enumerator: 5-1
 
 A cat with mass $m$ sits on a turntable at a radial position of $R$. The turntable is spinning at a constant angular velocity of $\vec{\omega} = \omega \hat{k}$ (see [Figure 5.1](#fig-5-1)). If the coefficient of static friction between the cat and the table is $\mu$, **what is the maximum rotation rate before the cat starts to slip?**
 
@@ -293,9 +293,9 @@ Overhead view of a rotating frame with a particle of mass $m$ moving at a speed 
 
 <!-- Source PDF page 107; printed label 98. -->
 
-(example-5-2)=
-
-::::{admonition} Sample Problem 5-2
+::::{prf:example}
+:label: example-5-2
+:enumerator: 5-2
 
 Let’s return to the question of the cat sitting on a turntable from [Sample Problem 5-1](#example-5-1). Now, the cat starts to move radially outward at a constant speed of $v^{\prime }\hat{\imath}^{\prime }$. **At what radius will the cat start to slip?**
 
@@ -341,11 +341,7 @@ $$
 \vec{F}_{I}= 2mv^{\prime }\omega \hat{\jmath}^{\prime }- m\omega ^{2}x^{\prime }\hat{\imath}^{\prime }
 $$
 
-::::
-
 <!-- Source PDF page 108; printed label 99. -->
-
-::::{admonition} Continued
 
 We now have an equation for the net inertial force, which is only friction in this case (gravity and the normal force will cancel because the cat doesn’t leave the surface of the table). [Figure 5.3](#fig-5-3) shows the direction of $\vec{F}_{I}$ in pink. Note that $\vec{F}_{I}$ is not radial because the two fictitious forces make the cat want to move in two perpendicular directions. Solving for $\vec{F}_{I}$ is very challenging in the inertial frame.
 
@@ -433,7 +429,7 @@ Thus, non-inertial motion on Earth’s surface will vary with latitude.
 :::{figure} ../images/figures/figure-5-5.png
 :label: fig-5-5
 :enumerator: 5.5
-:alt: Figure 5.5 from the source textbook
+:alt: At latitude θ the local vertical points radially outward. A second diagram resolves Earth’s angular velocity along the local axes.
 :width: 390px
 
 (a) A person at a latitude of $\theta$. The moving coordinate system has $\hat{k}^{\prime }$ normal to the surface whereas $\vec{\omega}$ is in the $\hat{k}$ direction of the inertial frame (see also, Figure 5.4). (b) Zoom in of the reference frame at a latitude of $\theta$ showing the components of $\vec{\omega}$ in the $\hat{k}^{\prime }$ and $\hat{\jmath}^{\prime }$ coordinates.
@@ -560,7 +556,7 @@ where $a$ is the acceleration due to the net (real) forces acting on the pendulu
 :::{figure} ../images/figures/figure-5-8.png
 :label: fig-5-8
 :enumerator: 5.8
-:alt: Figure 5.8 from the source textbook
+:alt: The pendulum string makes angle δ with the local vertical. A right triangle resolves the horizontal projection along the two horizontal axes.
 :width: 325px
 
 Vector diagram for tension in a pendulum relative to $\hat{\imath}^{\prime },\hat{\jmath}^{\prime },\hat{k}^{\prime }$. Left: A 3-D view of the tension. The tension is shown by the red arrow. The pendulum makes an angle $\delta$ with respect to $\hat{k}^{\prime }$. The black arrows at the bottom show the component of tension in the $x^{\prime },y^{\prime }$ plane and along the $x^{\prime }$ and $y^{\prime }$ axes. Right: A bird’s eye view of the $x^{\prime },y^{\prime }$ plane with the component of tension and the pendulum rope length in this plane.
@@ -686,7 +682,7 @@ Fisher Scientific provides [a primer on centrifuge theory](https://www.fishersci
 (sec-5-7)=
 ## 5.7 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter applies the basic concepts of non-inertial frames from [Chapter 4](#ch-4) to more complex problems. In particular, this chapter expands on the Coriolis and centrifugal fictitious forces in rotating frames. The general equation for the fictitious forces is,
 
@@ -704,7 +700,7 @@ But for some types of high-precision physics, such as weather patterns, satellit
 
 ::::
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **For No Rotation:**
 
@@ -726,11 +722,7 @@ $$
 \vec{v}^{\prime }= \vec{v} - \vec{\omega} \times \vec{r}^{\prime }- \vec{u}
 $$
 
-::::
-
 <!-- Source PDF page 117; printed label 108. -->
-
-::::{admonition} Continued
 
 **Rotating Frame Fictitious Forces:**
 
@@ -769,9 +761,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-5-1)=
-
-::::{admonition} Practice Problem 5-1
+::::{exercise}
+:label: problem-5-1
+:enumerator: 5-1
 
 For the following questions, which fictitious force(s) are non-zero?
 
@@ -785,11 +777,13 @@ d) A ladybug is walking towards the edge of a merry-go-round that is spinning at
 
 e) A ladybug is running towards the edge of a merry-go-round that is decelerating its spin speed and has gone off the rails and is moving away from its starting point with a constant acceleration.
 
+[Solution in Appendix C](#solution-5-1)
+
 ::::
 
-(problem-5-2)=
-
-::::{admonition} Practice Problem 5-2
+::::{exercise}
+:label: problem-5-2
+:enumerator: 5-2
 
 Astronauts use centrifuges to simulate the high accelerations they can experience during launch and re-entry. NASA’s 20-G centrifuge at Ames has a radius of 8.84 m and is rated up to $12.5g$ for human subjects. The facility can reach $20g$ for non-human payloads. See the [NASA facility fact sheet](https://www.nasa.gov/wp-content/uploads/2023/12/lsarf-fs-29sep2020.pdf?emrc=68c044f34165b).
 
@@ -799,13 +793,15 @@ b) The centrifuge can simulate accelerations that are equivalent to $20g$ (20 ti
 
 c) Plot angular velocity versus centrifugal acceleration from $1g$ to $20g$. Adjust your plot for different size centrifuges and see how the values change.
 
+[Solution in Appendix C](#solution-5-2)
+
 ::::
 
 <!-- Source PDF page 119; printed label 110. -->
 
-(problem-5-3)=
-
-::::{admonition} Practice Problem 5-3
+::::{exercise}
+:label: problem-5-3
+:enumerator: 5-3
 
 A cat sits on a rotating table that is rotating in the counter-clockwise direction with an angular velocity that is decelerating. Draw a free-body diagram showing the correct directions of the fictitious forces acting on the cat.
 
@@ -818,19 +814,23 @@ A cat sits on a rotating table that is rotating in the counter-clockwise directi
 Figure for [Problem 5-3](#problem-5-3).
 :::
 
+[Solution in Appendix C](#solution-5-3)
+
 ::::
 
-(problem-5-4)=
-
-::::{admonition} Practice Problem 5-4
+::::{exercise}
+:label: problem-5-4
+:enumerator: 5-4
 
 Typical vinyl records spin $33 \frac{1}{3}$ times per minute. What is the magnitude and direction of the Coriolis force experienced by a ladybug $(m = 0.02$ g) that is crawling radially outward with a velocity of 1 cm $\mathrm{s}^{-1}$ at a distance of 10 cm from the axis of rotation?
 
+[Solution in Appendix C](#solution-5-4)
+
 ::::
 
-(problem-5-5)=
-
-::::{admonition} Practice Problem 5-5
+::::{exercise}
+:label: problem-5-5
+:enumerator: 5-5
 
 An amusement park ride spins its riders in a large circle and then tilts the circle into a vertical position. Before it begins to tilt, it has to accelerate to an angular velocity that will allow its riders to be safe at the top of the tilted circle. Assume the ride has a radius of 12 m.
 
@@ -840,13 +840,15 @@ b) The ride reaches a maximum centrifugal acceleration of $1g$ before it tilts. 
 
 c) Find the magnitudes of the azimuthal and centrifugal forces in terms of rider mass halfway through the acceleration phase, at 45 seconds.
 
+[Solution in Appendix C](#solution-5-5)
+
 ::::
 
 <!-- Source PDF page 120; printed label 111. -->
 
-(problem-5-6)=
-
-::::{admonition} Practice Problem 5-6
+::::{exercise}
+:label: problem-5-6
+:enumerator: 5-6
 
 A race car driver at the Indy 500 races (latitude is 40 deg N) is traveling south in their reference frame.
 
@@ -858,29 +860,35 @@ $$
 7.27 \times 10^{-5}\mathrm{s}^{-1}.
 $$
 
+[Solution in Appendix C](#solution-5-6)
+
 ::::
 
-(problem-5-7)=
-
-::::{admonition} Practice Problem 5-7
+::::{exercise}
+:label: problem-5-7
+:enumerator: 5-7
 
 A group of astronauts crash land on a planet with an unknown angular velocity of rotation. The astronauts have a Foucault pendulum, and they measure the period of precession of 38 hours at their unknown latitude of $\theta$. The astronauts then walk north and estimate their new position as being $10^{\circ}$ above the original latitude. They then measure a new period of precession for the Foucault pendulum of 31 hours. What original latitudes are consistent with the two periods? How could observing the direction of precession distinguish them? The identity $\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$ may be useful.
 
+[Solution in Appendix C](#solution-5-7)
+
 ::::
 
-(problem-5-8)=
-
-::::{admonition} Practice Problem 5-8
+::::{exercise}
+:label: problem-5-8
+:enumerator: 5-8
 
 On a physics field trip, you drop a pebble from rest in the elevator shaft of the CN Tower (latitude of 43.5 deg, height of 500 m). As the pebble falls, it is deflected along the $x^{\prime }-$ axis. If $+\hat{\imath}^{\prime }$ is East and $-\hat{\imath}^{\prime }$ is West, what is the magnitude and direction of the deflection in $x^{\prime }$? (Hint, you will need to solve for the deflection as a function of $\dot{z}^{\prime }$ to answer this question. You can assume that the deflection is small such that only the velocity from $\dot{z}^{\prime }$ matters for the Coriolis force. Use an angular velocity of $7.27\times 10^{-5}\mathrm{s}^{-1}$ for the Earth.)
+
+[Solution in Appendix C](#solution-5-8)
 
 ::::
 
 <!-- Source PDF page 121; printed label 112. -->
 
-(problem-5-9)=
-
-::::{admonition} Practice Problem 5-9
+::::{exercise}
+:label: problem-5-9
+:enumerator: 5-9
 
 A bead of mass $m$ starts at position $x_0$ along a smooth rod of length $L$, where $0<x_0<L$. The rod rotates about one end with constant angular speed $\omega$, as shown below. Take the positive $x^{\prime}$ direction along the rod away from the pivot and the positive $y^{\prime}$ direction perpendicular to it in the horizontal plane.
 
@@ -900,5 +908,7 @@ d) Find $x^{\prime}(t)$ for initial velocity $\dot{x}^{\prime}(0)=\omega L$, whi
 
 The bead is pushed along the positive $x^{\prime }-$axis.
 :::
+
+[Solution in Appendix C](#solution-5-9)
 
 ::::

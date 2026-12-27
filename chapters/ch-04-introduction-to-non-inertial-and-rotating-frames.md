@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 80; printed label 71. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Review of relative motion and moving coordinates
 
@@ -153,9 +153,9 @@ The equivalence principle of mechanics describes how fictitious forces apply to 
 
 Let’s put non-inertial frames into practice with a couple of examples where the acceleration is linear (no rotation).
 
-(example-4-1)=
-
-::::{admonition} Sample Problem 4-1
+::::{prf:example}
+:label: example-4-1
+:enumerator: 4-1
 
 The mass is hanging from the ceiling of an elevator by a rope, and the elevator is moving upwards with an acceleration of $a_{e}$. **Compare the tension in the rope as measured by an observer in (a) an inertial frame and (b) the elevator’s moving frame.** See [Figure 4.3](#fig-4-3).
 
@@ -174,11 +174,7 @@ a) Inertial Frame: The observer $O$ on the ground is in an inertial (stationary)
 
 We have just two forces, tension and gravity, acting on the mass. And the mass has a net acceleration upwards of $a_{e}$. So from Newton’s second law we have:
 
-::::
-
 <!-- Source PDF page 84; printed label 75. -->
-
-::::{admonition} Continued
 
 $$
 \sum \vec{F} = m\vec{a}_{e}
@@ -224,9 +220,9 @@ which is the same answer as before from the inertial frame as expected. We need 
 
 <!-- Source PDF page 85; printed label 76. -->
 
-(example-4-2)=
-
-:::::{admonition} Sample Problem 4-2
+:::::{prf:example}
+:label: example-4-2
+:enumerator: 4-2
 
 A truck is carrying a box of mass $m$. When the truck decelerates at a rate of $a_{0}= 0.6g$, the box in the rear of the truck begins to slide forward relative to an observer sitting in the truck. If the coefficient of friction between the box and the truck is $\mu = 0.4$, **what is the acceleration of the box relative to (a) the ground and (b) the truck?**
 
@@ -692,9 +688,9 @@ where $\sum \vec{F}_{I}$ is the net force in the inertial frame and the remainin
 
 This chapter looks at simple cases of rotating reference frames. We will get to more complicated cases in [Chapter 5](#ch-5).
 
-(example-4-3)=
-
-:::::{admonition} Sample Problem 4-3
+:::::{prf:example}
+:label: example-4-3
+:enumerator: 4-3
 
 Consider a particle of mass $m$ in circular motion with a radius $R$ around a star of mass $M$ due to gravity at a constant angular speed of $\omega$. **Describe the motion of the particle in the inertial and the rotating frame.**
 
@@ -783,7 +779,7 @@ which is exactly what we had for the inertial frame.
 (sec-4-7)=
 ## 4.7 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter introduces the concepts of inertial and non-inertial frames. Inertial frames are reference frames that are either stationary or move with a constant velocity, whereas non-inertial frames are either accelerating or rotating.
 
@@ -823,7 +819,7 @@ Depending on your physics problem, it can be easier to solve a question in the n
 
 <!-- Source PDF page 97; printed label 88. -->
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Fictitious Forces:**
 
@@ -862,9 +858,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-4-1)=
-
-::::{admonition} Practice Problem 4-1
+::::{exercise}
+:label: problem-4-1
+:enumerator: 4-1
 
 A mass $M$ hangs from the ceiling of a train that is accelerating in the $+x-$direction.
 
@@ -872,11 +868,13 @@ a) Draw the free-body diagram for this mass in the frame of a person standing ou
 
 b) Draw the free-body diagram for this mass in the frame of a person standing inside the train.
 
+[Solution in Appendix C](#solution-4-1)
+
 ::::
 
-(problem-4-2)=
-
-::::{admonition} Practice Problem 4-2
+::::{exercise}
+:label: problem-4-2
+:enumerator: 4-2
 
 A 70 kg person stands on a bathroom scale in a moving elevator.
 
@@ -884,19 +882,23 @@ a) If the elevator has a *downward* acceleration of $a = \frac{g}{4}$, what is t
 
 b) If the elevator has an *upward* acceleration of $a = \frac{g}{4}$, what is the force of the person on the scale?
 
+[Solution in Appendix C](#solution-4-2)
+
 ::::
 
-(problem-4-3)=
-
-::::{admonition} Practice Problem 4-3
+::::{exercise}
+:label: problem-4-3
+:enumerator: 4-3
 
 A small object of mass $m$ is attached to an ideal rope and the top of the rope is held fixed on a moving train. What is the angle of deflection if the train is accelerating forward with a constant acceleration of $a = 0.5g$?
 
+[Solution in Appendix C](#solution-4-3)
+
 ::::
 
-(problem-4-4)=
-
-::::{admonition} Practice Problem 4-4
+::::{exercise}
+:label: problem-4-4
+:enumerator: 4-4
 
 A physics student stuck inside a cargo container of a train feels the train begin to accelerate. The student ties their shoe to the ceiling of the container and estimates the angle of deflection of the shoe from vertical to be $\theta$.
 
@@ -904,13 +906,15 @@ a) What is the acceleration of the train?
 
 b) What is the “effective gravity” the student feels?
 
+[Solution in Appendix C](#solution-4-4)
+
 ::::
 
 <!-- Source PDF page 99; printed label 90. -->
 
-(problem-4-5)=
-
-::::{admonition} Practice Problem 4-5
+::::{exercise}
+:label: problem-4-5
+:enumerator: 4-5
 
 A funicular train is accelerating up an incline with an angle $\theta$ above the horizontal.
 
@@ -918,19 +922,23 @@ a) Would the effective gravity felt by the passengers be higher or lower than $g
 
 b) If $a = 0.1g$ and $\theta = 30^{\circ}$, what is the magnitude of $g_{eff}$?
 
+[Solution in Appendix C](#solution-4-5)
+
 ::::
 
-(problem-4-6)=
-
-::::{admonition} Practice Problem 4-6
+::::{exercise}
+:label: problem-4-6
+:enumerator: 4-6
 
 A small object of mass $m$ is suspended from the ceiling of a train by an ideal rope of length $L$. If the mass oscillates like a simple pendulum, how does the period of oscillations change if the train goes from rest to an acceleration of $a = \frac{1}{3} g$?
 
+[Solution in Appendix C](#solution-4-6)
+
 ::::
 
-(problem-4-7)=
-
-::::{admonition} Practice Problem 4-7
+::::{exercise}
+:label: problem-4-7
+:enumerator: 4-7
 
 A wheel of radius $R$ rolls on the ground without slipping in the $+x-$direction with a constant speed at its center of mass of $v_{0}$. What is the magnitude of the centrifugal acceleration and the Coriolis acceleration of a point on the rim of the wheel?
 
@@ -943,11 +951,13 @@ A wheel of radius $R$ rolls on the ground without slipping in the $+x-$direction
 Figure for [Problem 4-7](#problem-4-7).
 :::
 
+[Solution in Appendix C](#solution-4-7)
+
 ::::
 
-(problem-4-8)=
-
-::::{admonition} Practice Problem 4-8
+::::{exercise}
+:label: problem-4-8
+:enumerator: 4-8
 
 A fun house at a local amusement park has a circular room with a rotating floor that has a constant angular speed of $\omega _{0}\hat{k}$ (up direction). A physics student enters the room. Which fictitious forces does the student feel if they:
 
@@ -957,13 +967,15 @@ b) sit at a radius $r$ from the center?
 
 c) move with a constant velocity from a radius $r_{1}$ to $r_{2}$?
 
+[Solution in Appendix C](#solution-4-8)
+
 ::::
 
 <!-- Source PDF page 100; printed label 91. -->
 
-(problem-4-9)=
-
-::::{admonition} Practice Problem 4-9
+::::{exercise}
+:label: problem-4-9
+:enumerator: 4-9
 
 Consider two astronauts in space far from any source of gravity. The spaceship is accelerating upwards (relative to an inertial observer watching the spaceship) at an acceleration of $a = 9.8$ m $\mathrm{s}^{-2}$. Inside, the two astronauts are throwing a ball back and forth. The ball has a mass $m$ and the two astronauts are 10 m away from each other.
 
@@ -987,5 +999,7 @@ d) Now consider an observer that is outside of the spaceship and not moving (the
 e) Solve for the minimum speed and time from the perspective of an observer in the inertial frame. Do you get the same answers as c)?
 
 f) Describe the trajectory of the ball in the frame of the inertial observer and the frame of the two astronauts?
+
+[Solution in Appendix C](#solution-4-9)
 
 ::::

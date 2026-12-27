@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 198; printed label 189. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Apply energy conservation to problems involving rolling and translation
 
@@ -162,9 +162,9 @@ for any velocity for the particle. So if you have a system that is fully describ
 
 A force that depends on position is conservative if its work is zero around every closed loop within its domain. A smooth conservative force has zero curl. The converse holds on a simply connected domain (see [Chapter 8.5.1](#sec-8-5-1)).
 
-(example-9-1)=
-
-::::{admonition} Sample Problem 9-1
+::::{prf:example}
+:label: example-9-1
+:enumerator: 9-1
 
 Consider a force $\vec{F} = -ky\hat{\imath}+kx\hat{\jmath}$. **Show that the work done on a particle by this force in a closed loop does not equal zero.**
 
@@ -178,11 +178,7 @@ $$
 
 where $\oint$ indicates a closed loop. You can take any closed loop for a conservative force. So it is handy to take a direct (simple) closed path. [Figure 9.1](#fig-9-1) shows a very simple closed loop from $(0,0) \rightarrow (a,0) \rightarrow (a,b) \rightarrow (0,b) \rightarrow (0,0)$. You can technically do any closed loop, but make the math easy for yourself and take something simple.
 
-::::
-
 <!-- Source PDF page 201; printed label 192. -->
-
-::::{admonition} Continued
 
 :::{figure} ../images/figures/figure-9-1.png
 :label: fig-9-1
@@ -224,9 +220,9 @@ So the total work done in this closed loop is $W = W_{1}+W_{2}+W_{3}+W_{4}= 0+ka
 (sec-9-3)=
 ## 9.3 Example Problems: Gravity and Rotation
 
-(example-9-2)=
-
-::::{admonition} Sample Problem 9-2
+::::{prf:example}
+:label: example-9-2
+:enumerator: 9-2
 
 A uniform spherical shell of mass $M$ and radius $R$ is able to rotate about a vertical axis without friction ([Figure 9.2](#fig-9-2)). A massless rope passes around the shell at its equator and over a pulley to a smaller mass $m$ that is hanging over the edge of a table. **If there are no losses in energy, what is the velocity of the mass** $m$ **after it has fallen a distance** $h$ **from rest?** Assume the pulley is a disk with mass $M_{p}$ and radius $R_{p}$.
 
@@ -323,9 +319,9 @@ So we have solved for the speed of the mass. To get the velocity, we need to spe
 
 ::::
 
-(example-9-3)=
-
-::::{admonition} Sample Problem 9-3
+::::{prf:example}
+:label: example-9-3
+:enumerator: 9-3
 
 Let’s try to solve the motion of an Atwood Machine where the pulley is a disk of mass $M$ and radius $R$. The hanging masses have mass $m_{1}$ and $m_{2}$. See [Figure 9.3](#fig-9-3). Assume that the rope connecting the masses is light (negligible mass) and inextensible (any stretch of the rope is negligible) and that the pulley has a frictionless ball bearing (so no energy losses). **What is the acceleration of the two masses?**
 
@@ -468,9 +464,9 @@ So our acceleration of $m_{1}$ is given by the above equation. And we can find t
 
 In general, you can use Newton’s laws or energy conservation to solve simple harmonic motion problems. But there are many cases where energy conservation can save you a lot of extra work. Consider using Newton’s laws to calculate the following problem instead.
 
-(example-9-4)=
-
-:::::{admonition} Sample Problem 9-4
+:::::{prf:example}
+:label: example-9-4
+:enumerator: 9-4
 
 Consider a mass $m$ hanging from the center of a disk pulley of mass $M$ and radius $R$ as shown in [Figure 9.6](#fig-9-6). The pulley is supported by an inextensible and massless rope that is fixed to the ceiling at one end and attached to a spring of spring constant $k$ on the other end. If the pulley rotates without slipping, **find the equilibrium position and the period of oscillations if the small mass** $m$ **is pulled down a small distance.** Assume there is no loss of energy from friction.
 
@@ -617,7 +613,7 @@ Try to solve the same problem using torques and forces. Be wary of your vector d
 (sec-9-5)=
 ## 9.5 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter applies energy conservation to physics problems. For the time-independent potentials used here, the change in mechanical energy is the net work done by nonconservative forces (see [Chapter 8](#ch-8)):
 
@@ -643,7 +639,7 @@ While going through this chapter and the practice problems below, compare the so
 
 ::::
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **Energy Conservation:**
 
@@ -667,9 +663,9 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-9-1)=
-
-::::{admonition} Practice Problem 9-1
+::::{exercise}
+:label: problem-9-1
+:enumerator: 9-1
 
 A roller coaster has a frictionless track in the $xz-$plane as shown below. The roller coaster car starts at the top of the track at rest. When the car is released, at which position(s) will it be moving with a maximum speed?
 
@@ -682,35 +678,37 @@ A roller coaster has a frictionless track in the $xz-$plane as shown below. The 
 The roller coaster car travels along the track starting at position $A$ and ending at position $H$.
 :::
 
+[Solution in Appendix C](#solution-9-1)
+
 ::::
 
-(problem-9-2)=
-
-::::{admonition} Practice Problem 9-2
+::::{exercise}
+:label: problem-9-2
+:enumerator: 9-2
 
 A rock of mass $M$ is released from a height $h$ above the ground. What is the velocity of the rock when it has fallen half the distance? Neglect air resistance.
 
+[Solution in Appendix C](#solution-9-2)
+
 ::::
 
-(problem-9-3)=
-
-::::{admonition} Practice Problem 9-3
+::::{exercise}
+:label: problem-9-3
+:enumerator: 9-3
 
 A mass $m$ attached to a spring with constant $k$ is released from rest at $x=A$, where $x$ is displacement from equilibrium. Find the potential and kinetic energy as functions of time in terms of $m$, $k$, and $A$. Plot these energies and their sum as a function of time from $t$ = 0 to $t = T$ (the period of oscillations). For the plot, choose arbitrary values for $k, m$, and $A$.
 
+[Solution in Appendix C](#solution-9-3)
+
 ::::
 
-(problem-9-4)=
-
-::::{admonition} Practice Problem 9-4
+::::{exercise}
+:label: problem-9-4
+:enumerator: 9-4
 
 A particle of mass $m$ slides on a frictionless wire that is bent to form a loop. The wire has a loop of radius $R$ and the particle starts from rest at a point that is level with the midpoint of the loop as shown in the figure. What is the magnitude of the normal force on the particle when it reaches the bottom of the loop?
 
-::::
-
 <!-- Source PDF page 214; printed label 205. -->
-
-::::{admonition} Continued
 
 :::{figure} ../images/figures/figure-9-10.png
 :label: fig-9-10
@@ -721,11 +719,13 @@ A particle of mass $m$ slides on a frictionless wire that is bent to form a loop
 The particle of mass $m$ travels on the loop of radius $R$.
 :::
 
+[Solution in Appendix C](#solution-9-4)
+
 ::::
 
-(problem-9-5)=
-
-::::{admonition} Practice Problem 9-5
+::::{exercise}
+:label: problem-9-5
+:enumerator: 9-5
 
 A small mass $m$ forms a pendulum with an ideal rope of length $L$. The small mass is brought to an angle of $60^{\circ}$ from the vertical and released from rest to strike a block right beneath the vertical as shown in the figure below. What is the speed of the particle right before it strikes the block? (Assume that the rope remains taut over the entire motion).
 
@@ -738,11 +738,13 @@ A small mass $m$ forms a pendulum with an ideal rope of length $L$. The small ma
 Mass striking a block
 :::
 
+[Solution in Appendix C](#solution-9-5)
+
 ::::
 
-(problem-9-6)=
-
-::::{admonition} Practice Problem 9-6
+::::{exercise}
+:label: problem-9-6
+:enumerator: 9-6
 
 A particle of mass $m$ sits at the top of a frictionless dome of radius $R$. The particle starts at rest but at $t$ = 0, it begins to slide off the dome. What is the speed of the particle as a function of its vertical height, $y$?
 
@@ -755,13 +757,15 @@ A particle of mass $m$ sits at the top of a frictionless dome of radius $R$. The
 Dome and particle.
 :::
 
+[Solution in Appendix C](#solution-9-6)
+
 ::::
 
 <!-- Source PDF page 215; printed label 206. -->
 
-(problem-9-7)=
-
-::::{admonition} Practice Problem 9-7
+::::{exercise}
+:label: problem-9-7
+:enumerator: 9-7
 
 An unloaded trampoline bed is at height $d$ above the ground and has an effective spring constant $k$. A jumper of mass $M$ starts from rest with the bed compressed vertically by $x_0$. Assume the bed acts as an ideal spring while supporting the jumper and that $x_0$ is large enough for the jumper to leave the bed with upward speed at height $d$. Neglect air resistance.
 
@@ -769,19 +773,23 @@ a) What maximum height above the ground does the jumper reach?
 
 b) An adult of mass $M$ and a child of mass $M/2$ start from the same compression $x_0$. How do their rises above the starting height compare? How do their maximum heights above the ground compare?
 
+[Solution in Appendix C](#solution-9-7)
+
 ::::
 
-(problem-9-8)=
-
-::::{admonition} Practice Problem 9-8
+::::{exercise}
+:label: problem-9-8
+:enumerator: 9-8
 
 A solid cylinder of mass $M$, radius $R$, and length $L$ is released from rest at the top of an incline of height $h$. It rolls without slipping to the bottom. What is the speed of the cylinder when it reaches the bottom?
 
+[Solution in Appendix C](#solution-9-8)
+
 ::::
 
-(problem-9-9)=
-
-::::{admonition} Practice Problem 9-9
+::::{exercise}
+:label: problem-9-9
+:enumerator: 9-9
 
 See the figure below. A solid cylinder of mass $M$ and radius $R$ is connected to a spring with spring constant $k$ at its center of mass as shown in the figure. The cylinder has a moment of inertia of $\frac{1}{2} MR^{2}$ at its center of mass and it can roll on the floor without slipping.
 
@@ -801,5 +809,7 @@ d) If the cylinder is displaced a small amount from equilibrium it will oscillat
 
 The cylinder and spring system.
 :::
+
+[Solution in Appendix C](#solution-9-9)
 
 ::::

@@ -3,7 +3,7 @@
 
 <!-- Source PDF page 61; printed label 52. -->
 
-::::{admonition} Learning Objectives
+::::{note} Learning Objectives
 
 - Introduce and define simple harmonic motion
 
@@ -400,9 +400,9 @@ The solution for a physical pendulum via $F = ma$ is non-trivial, because you ne
 (sec-3-5)=
 ## 3.5 Sample Problems
 
-(example-3-1)=
-
-::::{admonition} Sample Problem 3-1
+::::{prf:example}
+:label: example-3-1
+:enumerator: 3-1
 
 A block of mass $m$ is attached to two springs on a frictionless surface as shown in the figure below. If the block is displaced from equilibrium and set into simple harmonic motion, **find the period of oscillations for the block**.
 
@@ -419,11 +419,7 @@ Diagram of the system, with spring one having the constant $k_{1}$ and spring 2 
 
 Let’s first look at the free-body diagram of the system. There is the gravitational force and the normal force, which will be equal and opposite (no vertical motion). There are also restoring forces from each of the springs. If the block is displaced a distance $x$ from the equilibrium position, then the forces will be $F_{1}= -k_{1}x$ and $F_{2}= -k_{2}x$ (both springs are displaced by the same amount). The spring forces are in the same direction, because both act to move the block to equilibrium.
 
-::::
-
 <!-- Source PDF page 70; printed label 61. -->
-
-::::{admonition} Continued
 
 :::{figure} ../images/figures/figure-3-9.png
 :label: fig-3-9
@@ -473,9 +469,9 @@ This is the same solution as the simple (one spring) case, but $k \rightarrow k_
 
 <!-- Source PDF page 71; printed label 62. -->
 
-(example-3-2)=
-
-::::{admonition} Sample Problem 3-2
+::::{prf:example}
+:label: example-3-2
+:enumerator: 3-2
 
 A simple pendulum of mass $m$ and length $L$ is attached to a spring of constant $k$. The spring is horizontal and relaxed at the downward equilibrium, as shown. **Find the period of small oscillations.**
 
@@ -503,11 +499,7 @@ On the left is the free-body diagram of the spring-mass system, and on the right
 
 Write Newton's second law along the tangent. Tension acts along the rope and has zero tangential component.
 
-::::
-
 <!-- Source PDF page 72; printed label 63. -->
-
-::::{admonition} Continued
 
 With $a_{\mathrm{tan}}\approx\ddot x$, the linearized equation is
 
@@ -572,7 +564,7 @@ This [web site contains information on earthquake warning systems](https://www.e
 (sec-3-8)=
 ## 3.8 Summary
 
-::::{admonition} Key Takeaways
+::::{important} Key Takeaways
 
 This chapter focuses on simple harmonic motion and solving problems of simple harmonic motion using Newton’s laws. Simple harmonic motion is a periodic motion (system moves back and forth) that arises when a force has the form of
 
@@ -612,7 +604,7 @@ Thus, if you can get a simple harmonic motion problem into its differential equa
 
 <!-- Source PDF page 75; printed label 66. -->
 
-::::{admonition} Important Equations
+::::{important} Important Equations
 
 **General 2nd-Order Differential:**
 
@@ -686,25 +678,29 @@ $$
 
 See [Appendix C](#app-c) for answers to the practice problems.
 
-(problem-3-1)=
-
-::::{admonition} Practice Problem 3-1
+::::{exercise}
+:label: problem-3-1
+:enumerator: 3-1
 
 If you are given a clock made from a simple mass and spring system, but the clock is running slow such that each oscillation takes twice as long as it should, what change can you make to the mass to correct the clock?
 
+[Solution in Appendix C](#solution-3-1)
+
 ::::
 
-(problem-3-2)=
-
-::::{admonition} Practice Problem 3-2
+::::{exercise}
+:label: problem-3-2
+:enumerator: 3-2
 
 A standard pendulum clock on Earth has a period of 2 s. If NASA wants to engineer a series of simple pendulum clocks that can keep proper time on all of the planets in the Solar System, what arm lengths would be necessary for each planet?
 
+[Solution in Appendix C](#solution-3-2)
+
 ::::
 
-(problem-3-3)=
-
-::::{admonition} Practice Problem 3-3
+::::{exercise}
+:label: problem-3-3
+:enumerator: 3-3
 
 An antique pendulum clock uses a uniform rod of length $L$ and mass $m$ pivoted at one end. Its center of mass lies $L/2$ from the pivot, and its moment of inertia about the pivot is $mL^2/3$. Assume small oscillations.
 
@@ -714,11 +710,13 @@ b) Plot the period as a function of rod length for lengths between 10 cm and 1 m
 
 c) What length would give you a period of 1 s? Check your answer against your plots from part b).
 
+[Solution in Appendix C](#solution-3-3)
+
 ::::
 
-(problem-3-4)=
-
-::::{admonition} Practice Problem 3-4
+::::{exercise}
+:label: problem-3-4
+:enumerator: 3-4
 
 Two springs with different spring constants are attached to a mass $(m)$ as shown. What is the angular frequency of this simple harmonic motion produced by this system?
 
@@ -731,13 +729,15 @@ Two springs with different spring constants are attached to a mass $(m)$ as show
 Figure for [Problem 3-4](#problem-3-4).
 :::
 
+[Solution in Appendix C](#solution-3-4)
+
 ::::
 
 <!-- Source PDF page 77; printed label 68. -->
 
-(problem-3-5)=
-
-::::{admonition} Practice Problem 3-5
+::::{exercise}
+:label: problem-3-5
+:enumerator: 3-5
 
 An elevator is falling at nearly the free-fall acceleration. If the elevator also contains a simple pendulum clock, what happens to the periodic motion of the pendulum clock if:
 
@@ -745,11 +745,13 @@ a) The elevator is stationary?
 
 b) The elevator is in free-fall? Note: free-fall means that the elevator is traveling at nearly the gravitational acceleration.
 
+[Solution in Appendix C](#solution-3-5)
+
 ::::
 
-(problem-3-6)=
-
-::::{admonition} Practice Problem 3-6
+::::{exercise}
+:label: problem-3-6
+:enumerator: 3-6
 
 Consider a pendulum-spring system where the angular frequency is:
 
@@ -761,11 +763,13 @@ a) The pendulum is released from rest at $x=A$, where $A$ is small enough for th
 
 b) Plot these equations for different values for $A, k, m$, and $L$ and observe how the graphs change.
 
+[Solution in Appendix C](#solution-3-6)
+
 ::::
 
-(problem-3-7)=
-
-::::{admonition} Practice Problem 3-7
+::::{exercise}
+:label: problem-3-7
+:enumerator: 3-7
 
 See the figure below. A mass, $m$, is sitting on an incline of angle $\theta$ and attached to a spring from the top. Assume the surface is frictionless. Take uphill as positive. Let $q$ be the displacement from the spring's relaxed position, and let $x=q-q_0$ be the displacement from equilibrium.
 
@@ -788,11 +792,13 @@ d) What is the period of oscillations for this motion? How does the period depen
 Figure for [Problem 3-7](#problem-3-7).
 :::
 
+[Solution in Appendix C](#solution-3-7)
+
 ::::
 
-(problem-3-8)=
-
-::::{admonition} Practice Problem 3-8
+::::{exercise}
+:label: problem-3-8
+:enumerator: 3-8
 
 A mass $m$ sits on a frictionless surface with one spring attached to each side. The springs have spring constants of $k_{1}$ and $3k_{1}$, respectively. If the mass is displaced from equilibrium with an amplitude $A$, it will oscillate.
 
@@ -806,11 +812,13 @@ d) Find the equations for displacement, velocity, and acceleration in terms of t
 
 e) Plot the functions from part d). Sample Python codes are available in the [online repository](https://github.com/QuadriviumPress/dynamicsTextbook/tree/main/py_notebooks).
 
+[Solution in Appendix C](#solution-3-8)
+
 ::::
 
-(problem-3-9)=
-
-::::{admonition} Practice Problem 3-9
+::::{exercise}
+:label: problem-3-9
+:enumerator: 3-9
 
 Two ideal springs with constants $k_{1}$ and $k_{2}$ are connected to each other and hang vertically from a ceiling. A mass is attached to the lower spring and the system is set in simple harmonic motion. Note that the two springs are connected in series with this arrangement.
 
@@ -824,13 +832,15 @@ $$
 
 Hint: For ideal (massless) springs that are connected, they will have the same force, but different displacements.
 
+[Solution in Appendix C](#solution-3-9)
+
 ::::
 
 <!-- Source PDF page 79; printed label 70. -->
 
-(problem-3-10)=
-
-::::{admonition} Practice Problem 3-10
+::::{exercise}
+:label: problem-3-10
+:enumerator: 3-10
 
 Three springs, $k_{1}, k_{2}$, and $k_{3}$ are attached to a mass, $m$ in series as shown in the figure below. Springs $k_{1}$ and $k_{2}$ are in series on one side with $k_{3}$ on the other. Assume the surface is frictionless. The mass is displaced from equilibrium by a small distance, $x$.
 
@@ -852,5 +862,7 @@ $$
 
 Figure for [Problem 3-10](#problem-3-10)
 :::
+
+[Solution in Appendix C](#solution-3-10)
 
 ::::

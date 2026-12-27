@@ -167,6 +167,13 @@ def main():
     report.check(not unanswered, f"all {len(problems)} practice problems have an answer in Appendix C",
                  ", ".join(unanswered))
 
+    linked = set(re.findall(
+        r"^::::\{exercise\}\n:label: problem-(\d+-\d+)\n:enumerator: \1\n"
+        r"(?:(?!^::::$).)*?^\[Solution in Appendix C\]\(#solution-\1\)$", body, re.M | re.S,
+    ))
+    report.check(linked == problems, "each exercise links to its own appendix solution",
+                 ", ".join(sorted(problems ^ linked)))
+
     # --- transcription artefacts -------------------------------------------
     stray = []
     for path, text in texts.items():
