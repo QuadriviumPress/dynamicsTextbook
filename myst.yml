@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: second-year-dynamics
   title: Second-Year Dynamics
@@ -19,15 +21,6 @@ project:
     - active learning
     - computational physics
     - open textbook
-  # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-  # page is fine in a browser. Internal links and missing files still fail.
-  error_rules:
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      severity: ignore
   numbering:
     headings: false
     math: false
@@ -49,6 +42,7 @@ project:
     - file: appendices/app-a-resources.md
     - file: appendices/app-b-derivations-and-approximations.md
     - file: appendices/app-c-solutions-to-problems.md
+      searchable: false
     - file: supplements.md
       children:
         - file: "py_notebooks/Ch1 Approximation Exercises.ipynb"
@@ -69,8 +63,10 @@ project:
           title: "Ch10 Central Forces Exercises"
     - file: video_links.md
     - file: provenance.md
+      searchable: false
+    - file: SOURCES.md
+      searchable: false
 site:
-  template: book-theme
   title: Second-Year Dynamics
   options:
     favicon: images/favicon.svg
@@ -78,12 +74,8 @@ site:
     logo_dark: images/logo-dark.svg
     logo_alt: Pendulum bob swinging from a pivot
     logo_text: Dynamics
-    logo_url: /
     style: styles/book.css
     hide_authors: true
   actions:
     - title: Original source
       url: https://github.com/QuadriviumPress/dynamicsTextbook
-  nav:
-    - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/dynamicsTextbook/blob/main/SOURCES.md

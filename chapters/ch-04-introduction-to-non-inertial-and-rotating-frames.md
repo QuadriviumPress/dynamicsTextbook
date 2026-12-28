@@ -1,6 +1,8 @@
 (ch-4)=
 # 4. Introduction to Non-Inertial and Rotating Frames
 
+[Summary](#sec-4-7) · [Practice Problems](#sec-4-8)
+
 <!-- Source PDF page 80; printed label 71. -->
 
 ::::{note} Learning Objectives

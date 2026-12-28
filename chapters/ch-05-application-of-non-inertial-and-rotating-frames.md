@@ -1,6 +1,8 @@
 (ch-5)=
 # 5. Application of Non-Inertial and Rotating Frames
 
+[Summary](#sec-5-7) · [Practice Problems](#sec-5-8)
+
 <!-- Source PDF page 101; printed label 92. -->
 
 ::::{note} Learning Objectives

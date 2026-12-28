@@ -1,0 +1,11 @@
+{
+  "search": {
+    "app-c-solutions-to-problems": false,
+    "provenance": false,
+    "ch-01-calculus-and-vectors": true,
+    "app-a-resources": true,
+    "sources": false
+  },
+  "maxWebBytes": 10000000,
+  "maxExportBytes": 19000000
+}

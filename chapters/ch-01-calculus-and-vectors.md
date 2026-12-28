@@ -1,6 +1,8 @@
 (ch-1)=
 # 1. Calculus and Vectors
 
+[Summary](#sec-1-8) · [Practice Problems](#sec-1-9)
+
 <!-- Source PDF page 11; printed label 2. -->
 
 ::::{note} Learning Objectives

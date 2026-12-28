@@ -1,6 +1,8 @@
 (ch-12)=
 # 12. The Lagrange Method
 
+[Summary](#sec-12-7) · [Practice Problems](#sec-12-8)
+
 <!-- Source PDF page 257; printed label 248. -->
 
 ::::{note} Learning Objectives

@@ -7,13 +7,15 @@ Queen’s University’s PHYS 206 course by **Sarah Sadavoy**, with support from
 This web edition follows the **Fall 2025** source. The original is titled
 *Untitled Dynamics Textbook (A work in progress)*.
 
+## Start reading
+
 Start with the [introduction](front/introduction.md), or go directly to
 [Calculus and Vectors](chapters/ch-01-calculus-and-vectors.md). The book proceeds
 through Newtonian motion, oscillations, accelerating and rotating frames,
 momentum, energy, central forces, orbits, and the Lagrange method.
 
-The chapters retain the source’s learning objectives, quick questions, worked
-examples, student commentary, applications, summaries, and practice problems.
+Try each quick question before reading on. Use the summary to review the
+main results, then attempt the practice problems before consulting the solutions.
 The appendices provide [resources](appendices/app-a-resources.md),
 [derivations](appendices/app-b-derivations-and-approximations.md), and
 [solutions](appendices/app-c-solutions-to-problems.md).

@@ -1,6 +1,8 @@
 (ch-9)=
 # 9. Application of Energy Conservation
 
+[Summary](#sec-9-5) · [Practice Problems](#sec-9-6)
+
 <!-- Source PDF page 198; printed label 189. -->
 
 ::::{note} Learning Objectives

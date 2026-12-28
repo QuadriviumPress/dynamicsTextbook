@@ -746,6 +746,19 @@ class Page:
         return "\n\n".join(parts)
 
 
+def add_review_links(text):
+    """Use the source section IDs so numbering and cross-references stay intact."""
+    links = []
+    for label, title in re.findall(r"^\((sec-[\d-]+)\)=\n## [\d.]+ (.+)$", text, re.M):
+        if title.startswith("Summary"):
+            links.append(f"[Summary](#{label})")
+        elif title.startswith("Practice Problems"):
+            links.append(f"[Practice Problems](#{label})")
+    if not links:
+        return text
+    return re.sub(r"^# .+$", lambda m: m[0] + "\n\n" + " · ".join(links), text, count=1, flags=re.M)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "build/converted")
@@ -798,7 +811,7 @@ def main():
         if pages:
             path = out / filename
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text("\n\n".join(parts) + "\n")
+            path.write_text(add_review_links("\n\n".join(parts) + "\n"))
             manifest["documents"].append({"file": filename, "title": division["title"], "number": number, "pages": pages})
     (out / "source").mkdir(exist_ok=True)
     (out / "source/conversion.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
