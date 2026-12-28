@@ -29,5 +29,5 @@ Learning objectives use `{note}` and key takeaways and important equations use `
 ## Search
 
 Appendix C and the provenance page stay in the contents and are excluded from
-site search. Both `build` and `check` run `scripts/check-site.mjs` to verify
+site search. Both `build` and `check` run `myst-tools check-site` to verify
 the published pages and index. Preserve exercise and answer links.
