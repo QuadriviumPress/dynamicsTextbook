@@ -1,12 +1,13 @@
 # Dynamics textbook: PDF to MyST conversion plan
 
+Historical record of the conversion. See the [current build instructions](../README.md#build) for routine maintenance. Paths below are relative to the repository root.
+
 ## Source established
 
 Use `tex/phys206_f25_textbook.pdf`, the Fall 2025 edition announced on
 August 20, 2025 in the local and upstream README. It contains 305 physical
 PDF pages. The 2023 and 2024 PDFs remain historical sources.
 
-The upstream repository inspected on September 9, 2026 still advertises this
 The upstream repository inspected on September 9, 2026 still advertised this
 edition. That repository, OSTP/dynamicsTextbook, is no longer published; this
 edition is maintained at <https://github.com/QuadriviumPress/dynamicsTextbook>. A live Git ref comparison
