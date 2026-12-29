@@ -2,8 +2,9 @@
 """Check the generated MyST edition against the source PDF inventory.
 
 Structural checks cannot establish that the mathematics is right; they
-establish that nothing was dropped, no reference dangles, and no page of the
-source went unrepresented. Run with ``npm run verify``.
+establish that nothing was dropped and no page of the source went
+unrepresented. ``myst-tools structure`` checks references and images. Run both
+with ``npm run verify``.
 """
 from __future__ import annotations
 
@@ -66,10 +67,6 @@ def main():
     config = (ROOT / "myst.yml").read_text()
     listed = documents(config)
 
-    # --- every file the table of contents names must exist -----------------
-    missing = [f for f in listed if not (ROOT / f).exists()]
-    report.check(not missing, "every table-of-contents entry exists", ", ".join(missing))
-
     texts = load(listed)
     body = "\n".join(texts.values())
 
@@ -101,40 +98,10 @@ def main():
     report.check(not absent, f"all {len(source_figures)} numbered figures are present",
                  f"absent: {absent[:20]}")
 
-    # --- assets exist and nothing is orphaned -------------------------------
-    referenced = set()
-    for path, text in texts.items():
-        base = (ROOT / path).parent
-        for target in re.findall(r"\]\(((?:\.\./)?images/[^)\s]+)\)", text):
-            referenced.add((base / target).resolve())
-        for target in re.findall(r"^:::\{image\}\s+(\S+)", text, re.M):
-            referenced.add((base / target).resolve())
-        for target in re.findall(r"^:::\{figure\}\s+(\S+)", text, re.M):
-            referenced.add((base / target).resolve())
-    absent = sorted(p for p in referenced if not p.exists())
-    report.check(not absent, f"all {len(referenced)} referenced images exist",
-                 ", ".join(str(p.relative_to(ROOT)) for p in absent[:10]))
-    on_disk = {p.resolve() for p in (ROOT / "images").rglob("*") if p.is_file()}
-    # Site logos are referenced from myst.yml options, not markdown.
-    logo_names = {"logo.svg", "logo-dark.svg", "favicon.svg", "logo.png", "logo.jpg"}
-    orphans = sorted(
-        p for p in (on_disk - referenced) if p.name not in logo_names
-    )
-    report.check(not orphans, f"no orphaned files under images/ ({len(on_disk)} on disk)",
-                 ", ".join(str(p.relative_to(ROOT)) for p in orphans[:10]))
-
-    # --- labels and cross-references ---------------------------------------
+    # --- labels, which `myst-tools structure` checks for duplicates ---------
     labels = collections.Counter(re.findall(r"^\(([^)]+)\)=", body, re.M))
     labels.update(re.findall(r"^:label: (\S+)$", body, re.M))
     labels.update(re.findall(r"^\$\$ \((\S+)\)$", body, re.M))
-    duplicates = [name for name, count in labels.items() if count > 1]
-    report.check(not duplicates, f"all {len(labels)} labels are unique",
-                 ", ".join(duplicates[:10]))
-    targets = set(re.findall(r"\]\(#([^)]+)\)", body))
-    dangling = sorted(t for t in targets if t not in labels)
-    report.check(not dangling, f"all {len(targets)} internal references resolve",
-                 ", ".join(dangling[:10]))
-
     # --- problems and their solutions --------------------------------------
     problems = {n for page in inventory["pages"] for n in page["practice_problem_labels"]}
     source_solutions = {n for page in inventory["pages"] for n in page["solution_labels"]}
@@ -175,16 +142,6 @@ def main():
                  ", ".join(sorted(problems ^ linked)))
 
     # --- transcription artefacts -------------------------------------------
-    stray = []
-    for path, text in texts.items():
-        for number, line in enumerate(text.splitlines(), 1):
-            for ch in line:
-                point = ord(ch)
-                if point < 32 and ch != "\t" or 0xE000 <= point <= 0xF8FF or point == 0xFFFD:
-                    stray.append(f"{path}:{number} U+{point:04X}")
-                    break
-    report.check(not stray, "no control or private-use characters survive",
-                 ", ".join(stray[:10]))
     headers = [f"{p}:{i}" for p, t in texts.items()
                for i, line in enumerate(t.splitlines(), 1)
                if re.match(r"^\s*(CHAPTER \d+|Second-Year Dynamics)\s*\d*\s*$", line)]

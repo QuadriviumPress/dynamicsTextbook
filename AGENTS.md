@@ -26,7 +26,7 @@ npm run extract
 
 ## Intentional differences
 
-- `verify` runs `python3 scripts/verify_book.py`.
+- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify_book.py`) holds the checks that only this book needs: coverage of the source PDF, solutions and equation numbers. `--no-unused-images` makes unused images an error.
 - `extract` (`python3 scripts/convert_pdf.py`) rebuilds Markdown from the source PDF. It is not part of `check`.
 - Front matter, chapters, and back matter are split across `front/`, `chapters/`, `back/`, and `appendices/`.
 
