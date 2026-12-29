@@ -213,8 +213,6 @@ $$
 
 2. Recall that the maximum static friction is $f_{\max} = \mu N$, where $\mu$ is the coefficient of static friction. If $M_{1}= M_{2}$ and the angle is $30^{\circ}$, what is the value of $\mu$ needed for the system to remain at rest?
 
-::::
-
 :::::
 
 ::::{admonition} Lance’s Thoughts
