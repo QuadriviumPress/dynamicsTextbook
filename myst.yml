@@ -24,6 +24,10 @@ project:
   numbering:
     headings: false
     math: false
+  abbreviations:
+    SI: International System of Units
+    LIGO: Laser Interferometer Gravitational-Wave Observatory
+    RHR: right-hand rule
   toc:
     - file: index.md
     - file: front/introduction.md
@@ -69,6 +73,7 @@ project:
 site:
   title: Second-Year Dynamics
   options:
+    outline_maxdepth: 2
     favicon: images/favicon.svg
     logo: images/logo.svg
     logo_dark: images/logo-dark.svg
