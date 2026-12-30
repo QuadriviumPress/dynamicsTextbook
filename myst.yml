@@ -15,6 +15,12 @@ project:
     content: CC-BY-NC-SA-4.0
   open_access: true
   github: QuadriviumPress/dynamicsTextbook
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
     - classical mechanics
     - dynamics
@@ -24,6 +30,64 @@ project:
   numbering:
     headings: false
     math: false
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/dynamics-textbook.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/dynamics-textbook.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/dynamics-textbook.pdf
+      articles:
+        - file: front/introduction.md
+          level: 0
+        - file: chapters/ch-01-calculus-and-vectors.md
+          level: 0
+        - file: chapters/ch-02-newtonian-motion.md
+          level: 0
+        - file: chapters/ch-03-simple-harmonic-motion.md
+          level: 0
+        - file: chapters/ch-04-introduction-to-non-inertial-and-rotating-frames.md
+          level: 0
+        - file: chapters/ch-05-application-of-non-inertial-and-rotating-frames.md
+          level: 0
+        - file: chapters/ch-06-momentum-and-variable-mass.md
+          level: 0
+        - file: chapters/ch-07-angular-momentum-and-torque.md
+          level: 0
+        - file: chapters/ch-08-work-and-energy.md
+          level: 0
+        - file: chapters/ch-09-application-of-energy-conservation.md
+          level: 0
+        - file: chapters/ch-10-central-forces-and-motion-in-space.md
+          level: 0
+        - file: chapters/ch-11-orbits-and-kepler-s-laws.md
+          level: 0
+        - file: chapters/ch-12-the-lagrange-method.md
+          level: 0
+        - file: appendices/app-a-resources.md
+          level: 0
+        - file: appendices/app-b-derivations-and-approximations.md
+          level: 0
+        - file: appendices/app-c-solutions-to-problems.md
+          level: 0
+        - file: supplements.md
+          level: 0
+        - file: video_links.md
+          level: 0
   abbreviations:
     SI: International System of Units
     LIGO: Laser Interferometer Gravitational-Wave Observatory
@@ -84,3 +148,10 @@ site:
   actions:
     - title: Original source
       url: https://github.com/QuadriviumPress/dynamicsTextbook
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/dynamicsTextbook/issues/new?labels=correction

@@ -183,3 +183,7 @@ article img[alt^="Mathematical expression"] {
 article table {
   font-variant-numeric: tabular-nums;
 }
+
+/* Bindery media styles */
+
+/* End Bindery media styles */
