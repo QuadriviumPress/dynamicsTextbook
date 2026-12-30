@@ -9,7 +9,7 @@ Fall 2025. Developed for PHYS 206 and flipped-classroom instruction.
 The original source repository was OSTP/dynamicsTextbook. That repository is no longer published; this edition is maintained at [QuadriviumPress/dynamicsTextbook](https://github.com/QuadriviumPress/dynamicsTextbook).
 Its August 20, 2025 update identifies the PDF used here. The original file is
 preserved as {download}`phys206_f25_textbook.pdf <tex/phys206_f25_textbook.pdf>`.
-The older 2023 and 2024 editions remain in the repository.
+The [2023 edition](https://github.com/QuadriviumPress/dynamicsTextbook/blob/c9579ca2d42ebfc1af1543072a779be7d0e13c2b/tex/phys206_f23_textbook.pdf) and [2024 edition](https://github.com/QuadriviumPress/dynamicsTextbook/blob/c9579ca2d42ebfc1af1543072a779be7d0e13c2b/tex/phys206_f24_textbook.pdf) are archived in the repository’s history.
 
 ## Conversion conventions
 

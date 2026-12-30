@@ -25,7 +25,7 @@ For a fuller account of this edition’s relationship to the source, see [proven
 - MyST Markdown chapters, front matter, and appendices
 - Extracted figures and math assets for the web edition
 - Conversion scripts and source maps under `scripts/` and `source/`
-- [Historical conversion plan](source/CONVERSION_PLAN.md)
+- [Historical conversion plan](https://github.com/QuadriviumPress/dynamicsTextbook/blob/c9579ca2d42ebfc1af1543072a779be7d0e13c2b/source/CONVERSION_PLAN.md)
 - Original PDF editions under `tex/`
 - Jupyter notebooks under `py_notebooks/`
 - Video links in [video_links.md](video_links.md)
