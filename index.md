@@ -28,3 +28,10 @@ The appendices provide [resources](appendices/app-a-resources.md),
 The textbook is distributed under the source repository’s linked
 [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 See the credits page for the separate notebook and video notices.
+
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
