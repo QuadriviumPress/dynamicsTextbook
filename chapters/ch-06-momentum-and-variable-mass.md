@@ -3,6 +3,12 @@
 
 [Summary](#sec-6-7) · [Practice Problems](#sec-6-8)
 
+```{admonition} Can a rocket accelerate without pushing against the surrounding air?
+:class: dropdown qp-review qp-chapter
+
+Yes. Expelled mass carries momentum opposite to the rocket’s thrust.
+```
+
 <!-- Source PDF page 122; printed label 113. -->
 
 ::::{note} Learning Objectives

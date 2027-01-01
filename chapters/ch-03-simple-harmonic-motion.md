@@ -3,6 +3,12 @@
 
 [Summary](#sec-3-8) · [Practice Problems](#sec-3-9)
 
+```{admonition} How far does a spring oscillator travel in one full period if its amplitude is 3 cm?
+:class: dropdown qp-review qp-chapter
+
+It covers four amplitudes in one complete cycle, totaling 12 cm.
+```
+
 <!-- Source PDF page 61; printed label 52. -->
 
 ::::{note} Learning Objectives

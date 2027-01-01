@@ -3,6 +3,12 @@
 
 [Summary](#sec-1-8) · [Practice Problems](#sec-1-9)
 
+```{admonition} Can a vector have a constant magnitude and a nonzero derivative?
+:class: dropdown qp-review qp-chapter
+
+Yes. A rotating unit vector changes direction even though its length stays one.
+```
+
 <!-- Source PDF page 11; printed label 2. -->
 
 ::::{note} Learning Objectives

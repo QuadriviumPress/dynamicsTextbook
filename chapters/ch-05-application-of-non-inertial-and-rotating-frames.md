@@ -3,6 +3,12 @@
 
 [Summary](#sec-5-7) · [Practice Problems](#sec-5-8)
 
+```{admonition} When does the Coriolis term vanish for a moving object in a rotating frame?
+:class: dropdown qp-review qp-chapter
+
+It vanishes when the relative velocity is parallel or antiparallel to the rotation axis.
+```
+
 <!-- Source PDF page 101; printed label 92. -->
 
 ::::{note} Learning Objectives

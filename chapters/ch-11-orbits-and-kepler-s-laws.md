@@ -3,6 +3,12 @@
 
 [Summary](#sec-11-6) · [Practice Problems](#sec-11-7)
 
+```{admonition} How does doubling the semimajor axis change the orbital period around a fixed central mass?
+:class: dropdown qp-review qp-chapter
+
+Kepler’s third law gives a factor of the square root of eight, about 2.83.
+```
+
 <!-- Source PDF page 237; printed label 228. -->
 
 ::::{note} Learning Objectives

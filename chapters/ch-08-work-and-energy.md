@@ -3,6 +3,12 @@
 
 [Summary](#sec-8-9) · [Practice Problems](#sec-8-10)
 
+```{admonition} What does the signed area under a force versus position curve measure?
+:class: dropdown qp-review qp-chapter
+
+Integrating the force component along the displacement gives work.
+```
+
 <!-- Source PDF page 173; printed label 164. -->
 
 ::::{note} Learning Objectives

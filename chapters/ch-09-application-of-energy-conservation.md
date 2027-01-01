@@ -3,6 +3,12 @@
 
 [Summary](#sec-9-5) · [Practice Problems](#sec-9-6)
 
+```{admonition} How can a potential energy graph reveal a turning point?
+:class: dropdown qp-review qp-chapter
+
+At a regular turning point the potential reaches the total energy and the kinetic energy vanishes.
+```
+
 <!-- Source PDF page 198; printed label 189. -->
 
 ::::{note} Learning Objectives

@@ -3,6 +3,12 @@
 
 [Summary](#sec-4-7) · [Practice Problems](#sec-4-8)
 
+```{admonition} Why can a loose object appear to slide backward in an accelerating vehicle?
+:class: dropdown qp-review qp-chapter
+
+The vehicle accelerates forward while the object tends to retain its initial inertial velocity.
+```
+
 <!-- Source PDF page 80; printed label 71. -->
 
 ::::{note} Learning Objectives

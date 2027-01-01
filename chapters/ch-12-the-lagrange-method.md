@@ -3,6 +3,12 @@
 
 [Summary](#sec-12-7) · [Practice Problems](#sec-12-8)
 
+```{admonition} Why can a simple pendulum require just one generalized coordinate?
+:class: dropdown qp-review qp-chapter
+
+The rod or taut string fixes the radius, leaving only the angle for planar motion.
+```
+
 <!-- Source PDF page 257; printed label 248. -->
 
 ::::{note} Learning Objectives

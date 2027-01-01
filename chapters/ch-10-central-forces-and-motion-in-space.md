@@ -3,6 +3,12 @@
 
 [Summary](#sec-10-8) · [Practice Problems](#sec-10-9)
 
+```{admonition} Why does motion in a central force stay in a plane for nonzero angular momentum?
+:class: dropdown qp-review qp-chapter
+
+Zero torque preserves the angular momentum vector. The position remains perpendicular to it.
+```
+
 <!-- Source PDF page 216; printed label 207. -->
 
 ::::{note} Learning Objectives

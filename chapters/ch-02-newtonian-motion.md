@@ -3,6 +3,12 @@
 
 [Summary](#sec-2-7) · [Practice Problems](#sec-2-8)
 
+```{admonition} What does zero net force tell you about acceleration in an inertial frame?
+:class: dropdown qp-review qp-chapter
+
+For a constant positive mass the acceleration vanishes, even if several forces act.
+```
+
 <!-- Source PDF page 38; printed label 29. -->
 
 ::::{note} Learning Objectives

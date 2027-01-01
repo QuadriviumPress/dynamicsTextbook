@@ -3,6 +3,12 @@
 
 [Summary](#sec-7-8) · [Practice Problems](#sec-7-9)
 
+```{admonition} Can a nonzero force exert zero torque about a chosen origin?
+:class: dropdown qp-review qp-chapter
+
+Yes. Its line of action can pass through the origin, giving zero lever arm.
+```
+
 <!-- Source PDF page 147; printed label 138. -->
 
 ::::{note} Learning Objectives

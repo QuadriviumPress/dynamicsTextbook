@@ -29,6 +29,34 @@ The textbook is distributed under the source repository’s linked
 [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 See the credits page for the separate notebook and video notices.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} Can a moving body have zero net force?
+:class: dropdown qp-review
+
+Yes. Its velocity then remains constant in an inertial frame. Motion in a straight line at steady speed is one example.
+
+[Review newtonian motion](chapters/ch-02-newtonian-motion.md)
+```
+
+```{admonition} Where is the acceleration greatest in magnitude during simple harmonic motion?
+:class: dropdown qp-review
+
+At the turning points. The restoring force is proportional to displacement, which has its largest magnitude there.
+
+[Review simple harmonic motion](chapters/ch-03-simple-harmonic-motion.md)
+```
+
+```{admonition} Why does a wrench work better when you push near the free end?
+:class: dropdown qp-review
+
+For the same perpendicular force, increasing the distance to the pivot increases the torque in direct proportion.
+
+[Review angular momentum and torque](chapters/ch-07-angular-momentum-and-torque.md)
+```
+
 ## Downloadable editions
 
 <!-- export-downloads:start -->
