@@ -28,7 +28,7 @@ npm run extract
 
 - Print exports: `build:exports`, `build:pdf`, `build:docx`.
 
-- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify_book.py`) holds the checks that only this book needs: coverage of the source PDF, solutions and equation numbers. `--no-unused-images` makes unused images an error.
+- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. It then runs `python3 scripts/verify_book.py` to check coverage of the source PDF, solutions and equation numbers. `--no-unused-images` makes unused images an error.
 - `extract` (`python3 scripts/convert_pdf.py`) rebuilds Markdown from the source PDF. It is not part of `check`.
 - Front matter, chapters, and back matter are split across `front/`, `chapters/`, `back/`, and `appendices/`.
 
