@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-06-momentum-and-variable-mass.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-6)=
 # 6. Momentum and Variable Mass
 

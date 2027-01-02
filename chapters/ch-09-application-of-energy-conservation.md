@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-09-application-of-energy-conservation.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-9)=
 # 9. Application of Energy Conservation
 

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-10-central-forces-and-motion-in-space.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-10)=
 # 10. Central Forces and Motion in Space
 

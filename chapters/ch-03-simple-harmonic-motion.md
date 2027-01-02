@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-03-simple-harmonic-motion.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-3)=
 # 3. Simple Harmonic Motion
 

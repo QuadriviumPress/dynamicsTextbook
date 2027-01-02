@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-07-angular-momentum-and-torque.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-7)=
 # 7. Angular Momentum and Torque
 

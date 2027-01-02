@@ -52,3 +52,19 @@ The textbook content follows the upstream licensing intent as **[CC BY-NC-SA 4.0
 - Videos: **[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)**; video credits to Lance Schonberg and Sarah Sadavoy
 
 Please retain credit to the original authors when you reuse or adapt this work.
+
+## Individual chapter PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each chapter keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

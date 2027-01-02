@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-02-newtonian-motion.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-2)=
 # 2. Newtonian Motion
 

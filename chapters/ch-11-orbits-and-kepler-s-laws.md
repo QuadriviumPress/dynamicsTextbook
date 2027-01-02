@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-11-orbits-and-kepler-s-laws.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-11)=
 # 11. Orbits and Kepler's Laws
 

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-12-the-lagrange-method.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-12)=
 # 12. The Lagrange Method
 

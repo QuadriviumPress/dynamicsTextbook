@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-01-calculus-and-vectors.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-1)=
 # 1. Calculus and Vectors
 

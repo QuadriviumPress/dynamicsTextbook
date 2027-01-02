@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-04-introduction-to-non-inertial-and-rotating-frames.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-4)=
 # 4. Introduction to Non-Inertial and Rotating Frames
 

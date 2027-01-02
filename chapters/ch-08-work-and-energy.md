@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-08-work-and-energy.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-8)=
 # 8. Work and Energy
 

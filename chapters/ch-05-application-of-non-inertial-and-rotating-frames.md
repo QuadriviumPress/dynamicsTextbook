@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-05-application-of-non-inertial-and-rotating-frames.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (ch-5)=
 # 5. Application of Non-Inertial and Rotating Frames
 
