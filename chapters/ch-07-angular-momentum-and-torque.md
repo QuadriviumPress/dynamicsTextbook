@@ -1,7 +1,7 @@
 (ch-7)=
 # 7. Angular Momentum and Torque
 
-[Summary](#sec-7-8) · [Practice Problems](#sec-7-9)
+[Summary](#sec-7-8) · [Practice Problems](#sec-7-9) · [Before you move on](#check-07)
 
 ```{admonition} Can a nonzero force exert zero torque about a chosen origin?
 :class: dropdown qp-review qp-chapter
@@ -1052,3 +1052,10 @@ Figure for [Problem 7-9](#problem-7-9).
 [Solution in Appendix C](#solution-7-9)
 
 ::::
+
+(check-07)=
+## Before you move on
+
+How can you change a torque without changing the force magnitude?
+
+Next · [8. Work and Energy](ch-08-work-and-energy.md)

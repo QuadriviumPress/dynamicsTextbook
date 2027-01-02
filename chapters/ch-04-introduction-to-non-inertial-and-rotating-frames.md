@@ -1,7 +1,7 @@
 (ch-4)=
 # 4. Introduction to Non-Inertial and Rotating Frames
 
-[Summary](#sec-4-7) · [Practice Problems](#sec-4-8)
+[Summary](#sec-4-7) · [Practice Problems](#sec-4-8) · [Before you move on](#check-04)
 
 ```{admonition} Why can a loose object appear to slide backward in an accelerating vehicle?
 :class: dropdown qp-review qp-chapter
@@ -1011,3 +1011,10 @@ f) Describe the trajectory of the ball in the frame of the inertial observer and
 [Solution in Appendix C](#solution-4-9)
 
 ::::
+
+(check-04)=
+## Before you move on
+
+How can you tell whether a reference frame is inertial?
+
+Next · [5. Application of Non-Inertial and Rotating Frames](ch-05-application-of-non-inertial-and-rotating-frames.md)

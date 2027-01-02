@@ -1,7 +1,7 @@
 (ch-3)=
 # 3. Simple Harmonic Motion
 
-[Summary](#sec-3-8) · [Practice Problems](#sec-3-9)
+[Summary](#sec-3-8) · [Practice Problems](#sec-3-9) · [Before you move on](#check-03)
 
 ```{admonition} How far does a spring oscillator travel in one full period if its amplitude is 3 cm?
 :class: dropdown qp-review qp-chapter
@@ -874,3 +874,10 @@ Figure for [Problem 3-10](#problem-3-10)
 [Solution in Appendix C](#solution-3-10)
 
 ::::
+
+(check-03)=
+## Before you move on
+
+At which points of a spring oscillation is kinetic energy greatest?
+
+Next · [4. Introduction to Non-Inertial and Rotating Frames](ch-04-introduction-to-non-inertial-and-rotating-frames.md)

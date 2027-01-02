@@ -1,7 +1,7 @@
 (ch-5)=
 # 5. Application of Non-Inertial and Rotating Frames
 
-[Summary](#sec-5-7) · [Practice Problems](#sec-5-8)
+[Summary](#sec-5-7) · [Practice Problems](#sec-5-8) · [Before you move on](#check-05)
 
 ```{admonition} When does the Coriolis term vanish for a moving object in a rotating frame?
 :class: dropdown qp-review qp-chapter
@@ -920,3 +920,10 @@ The bead is pushed along the positive $x^{\prime }-$axis.
 [Solution in Appendix C](#solution-5-9)
 
 ::::
+
+(check-05)=
+## Before you move on
+
+Explain a turn from the viewpoints of a passenger and a roadside observer.
+
+Next · [6. Momentum and Variable Mass](ch-06-momentum-and-variable-mass.md)

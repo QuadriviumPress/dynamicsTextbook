@@ -1,7 +1,7 @@
 (ch-10)=
 # 10. Central Forces and Motion in Space
 
-[Summary](#sec-10-8) · [Practice Problems](#sec-10-9)
+[Summary](#sec-10-8) · [Practice Problems](#sec-10-9) · [Before you move on](#check-10)
 
 ```{admonition} Why does motion in a central force stay in a plane for nonzero angular momentum?
 :class: dropdown qp-review qp-chapter
@@ -1038,3 +1038,10 @@ d) Is this a stable or unstable position? How do you know?
 [Solution in Appendix C](#solution-10-11)
 
 ::::
+
+(check-10)=
+## Before you move on
+
+Why does a central force conserve angular momentum about its center?
+
+Next · [11. Orbits and Kepler's Laws](ch-11-orbits-and-kepler-s-laws.md)

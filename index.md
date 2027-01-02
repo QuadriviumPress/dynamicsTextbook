@@ -7,6 +7,10 @@ Queen’s University’s PHYS 206 course by **Sarah Sadavoy**, with support from
 This web edition follows the **Fall 2025** source. The original is titled
 *Untitled Dynamics Textbook (A work in progress)*.
 
+## Who this book is for
+
+Students taking calculus-based mechanics can use this book to predict motion from forces. Bring basic algebra and trigonometry. The first chapter reviews vectors and the calculus of changing quantities.
+
 ## Start reading
 
 Start with the [introduction](front/introduction.md), or go directly to
@@ -38,7 +42,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Yes. Its velocity then remains constant in an inertial frame. Motion in a straight line at steady speed is one example.
 
-[Review newtonian motion](chapters/ch-02-newtonian-motion.md)
+[Review Newton’s laws of motion](chapters/ch-02-newtonian-motion.md#sec-2-2)
 ```
 
 ```{admonition} Where is the acceleration greatest in magnitude during simple harmonic motion?
@@ -46,7 +50,7 @@ Yes. Its velocity then remains constant in an inertial frame. Motion in a straig
 
 At the turning points. The restoring force is proportional to displacement, which has its largest magnitude there.
 
-[Review simple harmonic motion](chapters/ch-03-simple-harmonic-motion.md)
+[Review the restoring force in harmonic motion](chapters/ch-03-simple-harmonic-motion.md#sec-3-1)
 ```
 
 ```{admonition} Why does a wrench work better when you push near the free end?
@@ -54,7 +58,7 @@ At the turning points. The restoring force is proportional to displacement, whic
 
 For the same perpendicular force, increasing the distance to the pivot increases the torque in direct proportion.
 
-[Review angular momentum and torque](chapters/ch-07-angular-momentum-and-torque.md)
+[Review torque and the lever arm](chapters/ch-07-angular-momentum-and-torque.md#sec-7-2)
 ```
 
 ## Downloadable editions

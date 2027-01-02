@@ -1,7 +1,7 @@
 (ch-8)=
 # 8. Work and Energy
 
-[Summary](#sec-8-9) · [Practice Problems](#sec-8-10)
+[Summary](#sec-8-9) · [Practice Problems](#sec-8-10) · [Before you move on](#check-08)
 
 ```{admonition} What does the signed area under a force versus position curve measure?
 :class: dropdown qp-review qp-chapter
@@ -1258,3 +1258,10 @@ d) Verify your answer for c) by taking the curl of both forces.
 [Solution in Appendix C](#solution-8-10)
 
 ::::
+
+(check-08)=
+## Before you move on
+
+Give an example of a force that changes velocity but does no work.
+
+Next · [9. Application of Energy Conservation](ch-09-application-of-energy-conservation.md)

@@ -1,7 +1,7 @@
 (ch-12)=
 # 12. The Lagrange Method
 
-[Summary](#sec-12-7) · [Practice Problems](#sec-12-8)
+[Summary](#sec-12-7) · [Practice Problems](#sec-12-8) · [Before you move on](#check-12)
 
 ```{admonition} Why can a simple pendulum require just one generalized coordinate?
 :class: dropdown qp-review qp-chapter
@@ -1024,3 +1024,8 @@ Figure for [Problem 12-10](#problem-12-10).
 [Solution in Appendix C](#solution-12-10)
 
 ::::
+
+(check-12)=
+## Before you move on
+
+Which coordinate would you choose for a pendulum, and which constraint does it handle?

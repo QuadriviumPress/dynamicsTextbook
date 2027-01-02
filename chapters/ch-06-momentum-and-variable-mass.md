@@ -1,7 +1,7 @@
 (ch-6)=
 # 6. Momentum and Variable Mass
 
-[Summary](#sec-6-7) · [Practice Problems](#sec-6-8)
+[Summary](#sec-6-7) · [Practice Problems](#sec-6-8) · [Before you move on](#check-06)
 
 ```{admonition} Can a rocket accelerate without pushing against the surrounding air?
 :class: dropdown qp-review qp-chapter
@@ -1194,3 +1194,10 @@ c) Solve for $v(t)$. Hint, use Newton’s second law to set up a differential eq
 [Solution in Appendix C](#solution-6-11)
 
 ::::
+
+(check-06)=
+## Before you move on
+
+Where does the momentum of a rocket’s exhaust enter the momentum balance?
+
+Next · [7. Angular Momentum and Torque](ch-07-angular-momentum-and-torque.md)

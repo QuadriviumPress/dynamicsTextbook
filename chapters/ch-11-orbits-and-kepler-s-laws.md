@@ -1,7 +1,7 @@
 (ch-11)=
 # 11. Orbits and Kepler's Laws
 
-[Summary](#sec-11-6) · [Practice Problems](#sec-11-7)
+[Summary](#sec-11-6) · [Practice Problems](#sec-11-7) · [Before you move on](#check-11)
 
 ```{admonition} How does doubling the semimajor axis change the orbital period around a fixed central mass?
 :class: dropdown qp-review qp-chapter
@@ -877,3 +877,10 @@ d) What happens if $\varepsilon$ = 1?
 [Solution in Appendix C](#solution-11-11)
 
 ::::
+
+(check-11)=
+## Before you move on
+
+Compare the speed of a planet at the two ends of its orbit’s major axis.
+
+Next · [12. The Lagrange Method](ch-12-the-lagrange-method.md)

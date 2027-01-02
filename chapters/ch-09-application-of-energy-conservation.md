@@ -1,7 +1,7 @@
 (ch-9)=
 # 9. Application of Energy Conservation
 
-[Summary](#sec-9-5) · [Practice Problems](#sec-9-6)
+[Summary](#sec-9-5) · [Practice Problems](#sec-9-6) · [Before you move on](#check-09)
 
 ```{admonition} How can a potential energy graph reveal a turning point?
 :class: dropdown qp-review qp-chapter
@@ -821,3 +821,10 @@ The cylinder and spring system.
 [Solution in Appendix C](#solution-9-9)
 
 ::::
+
+(check-09)=
+## Before you move on
+
+How would you locate a turning point on a potential energy graph?
+
+Next · [10. Central Forces and Motion in Space](ch-10-central-forces-and-motion-in-space.md)

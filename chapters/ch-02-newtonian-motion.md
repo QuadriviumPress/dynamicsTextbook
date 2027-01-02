@@ -1,7 +1,7 @@
 (ch-2)=
 # 2. Newtonian Motion
 
-[Summary](#sec-2-7) · [Practice Problems](#sec-2-8)
+[Summary](#sec-2-7) · [Practice Problems](#sec-2-8) · [Before you move on](#check-02)
 
 ```{admonition} What does zero net force tell you about acceleration in an inertial frame?
 :class: dropdown qp-review qp-chapter
@@ -960,3 +960,10 @@ The double Atwood machine for [Problem 2-10](#problem-2-10).
 [Solution in Appendix C](#solution-2-10)
 
 ::::
+
+(check-02)=
+## Before you move on
+
+Draw separate force diagrams for two bodies pushing on each other.
+
+Next · [3. Simple Harmonic Motion](ch-03-simple-harmonic-motion.md)

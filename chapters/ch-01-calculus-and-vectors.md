@@ -1,7 +1,7 @@
 (ch-1)=
 # 1. Calculus and Vectors
 
-[Summary](#sec-1-8) · [Practice Problems](#sec-1-9)
+[Summary](#sec-1-8) · [Practice Problems](#sec-1-9) · [Before you move on](#check-01)
 
 ```{admonition} Can a vector have a constant magnitude and a nonzero derivative?
 :class: dropdown qp-review qp-chapter
@@ -1350,3 +1350,10 @@ d) $e^{x}$ for $x \approx 2$
 [Solution in Appendix C](#solution-1-13)
 
 ::::
+
+(check-01)=
+## Before you move on
+
+Sketch a curved path and draw its velocity vector at two points.
+
+Next · [2. Newtonian Motion](ch-02-newtonian-motion.md)
