@@ -1,7 +1,7 @@
 (ch-3)=
 # 3. Simple Harmonic Motion
 
-[Summary](#sec-3-8) · [Practice Problems](#sec-3-9) · [Before you move on](#check-03)
+[Summary](#sec-3-8) · [Practice Problems](#sec-3-9) · [A stiffer spring](#worked-03) · [Before you move on](#check-03)
 
 ```{admonition} How far does a spring oscillator travel in one full period if its amplitude is 3 cm?
 :class: dropdown qp-review qp-chapter
@@ -874,6 +874,27 @@ Figure for [Problem 3-10](#problem-3-10)
 [Solution in Appendix C](#solution-3-10)
 
 ::::
+
+(worked-03)=
+## A stiffer spring
+
+**Quick reference** — For a linear spring and negligible damping, $\omega=\sqrt{k/m}$ and $T=2\pi/\omega$.
+
+```{admonition} Worked example
+**Problem** — A 0.50 kg mass hangs from a 32 N/m spring. What is its period?
+
+**Strategy** — Measure displacement from equilibrium and find the angular frequency first.
+
+**Solution** — The ratio $k/m$ is 64 per second squared, so $\omega=8$ rad/s and $T=0.785$ s.
+
+**Check** — Doubling the mass would lengthen the period by a factor of $\sqrt{2}$.
+```
+
+```{warning} Common mistake
+The value 8 counts radians per second. A full cycle covers $2\pi$ radians.
+```
+
+**Explore further** — See [harmonic oscillation](https://quadriviumpress.com/physicsOfWaves/ch-01-harmonic-oscillation/) in *The Physics of Waves*.
 
 (check-03)=
 ## Before you move on

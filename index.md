@@ -33,6 +33,8 @@ The textbook is distributed under the source repository’s linked
 [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 See the credits page for the separate notebook and video notices.
 
+**Worked examples** · [A stiffer spring](chapters/ch-03-simple-harmonic-motion.md#worked-03) · [Turning a wrench](chapters/ch-07-angular-momentum-and-torque.md#worked-07) · [Comparing orbital periods](chapters/ch-11-orbits-and-kepler-s-laws.md#worked-11)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

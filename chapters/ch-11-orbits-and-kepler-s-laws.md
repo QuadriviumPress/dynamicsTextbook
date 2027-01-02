@@ -1,7 +1,7 @@
 (ch-11)=
 # 11. Orbits and Kepler's Laws
 
-[Summary](#sec-11-6) · [Practice Problems](#sec-11-7) · [Before you move on](#check-11)
+[Summary](#sec-11-6) · [Practice Problems](#sec-11-7) · [Comparing orbital periods](#worked-11) · [Before you move on](#check-11)
 
 ```{admonition} How does doubling the semimajor axis change the orbital period around a fixed central mass?
 :class: dropdown qp-review qp-chapter
@@ -877,6 +877,27 @@ d) What happens if $\varepsilon$ = 1?
 [Solution in Appendix C](#solution-11-11)
 
 ::::
+
+(worked-11)=
+## Comparing orbital periods
+
+**Quick reference** — For negligible satellite masses around the same central body, $T^2$ scales as $a^3$, where $a$ is the semimajor axis.
+
+```{admonition} Worked example
+**Problem** — One orbit has four times the semimajor axis of another. What is the period ratio?
+
+**Strategy** — Divide the two forms of Kepler’s third law.
+
+**Solution** — The squared ratio is $4^3=64$, so the period ratio is 8.
+
+**Check** — Squaring 8 recovers 64. The larger orbit takes longer.
+```
+
+```{warning} Common mistake
+Use distances from the center of the attracting body. Altitudes above its surface give a different ratio.
+```
+
+**Explore further** — See [circular and elliptical orbits](https://quadriviumpress.com/principlesOfMechanics/ch-09-central-force-motion/) in *Principles of Mechanics*.
 
 (check-11)=
 ## Before you move on

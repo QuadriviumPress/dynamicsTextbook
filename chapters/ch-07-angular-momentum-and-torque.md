@@ -1,7 +1,7 @@
 (ch-7)=
 # 7. Angular Momentum and Torque
 
-[Summary](#sec-7-8) · [Practice Problems](#sec-7-9) · [Before you move on](#check-07)
+[Summary](#sec-7-8) · [Practice Problems](#sec-7-9) · [Turning a wrench](#worked-07) · [Before you move on](#check-07)
 
 ```{admonition} Can a nonzero force exert zero torque about a chosen origin?
 :class: dropdown qp-review qp-chapter
@@ -1052,6 +1052,27 @@ Figure for [Problem 7-9](#problem-7-9).
 [Solution in Appendix C](#solution-7-9)
 
 ::::
+
+(worked-07)=
+## Turning a wrench
+
+**Quick reference** — Torque magnitude is $\tau=rF\sin\theta$, where the angle lies between the radius and force.
+
+```{admonition} Worked example
+**Problem** — A 40 N force acts at 30° to a 0.25 m handle. What torque does it exert about the bolt?
+
+**Strategy** — Resolve the force perpendicular to the handle.
+
+**Solution** — The turning component is $40\sin30^\circ=20$ N. Multiplying by 0.25 m gives 5 N m.
+
+**Check** — A perpendicular push would give the maximum of 10 N m.
+```
+
+```{warning} Common mistake
+Using the full force overestimates torque whenever some of the push points along the handle.
+```
+
+**Explore further** — See [rigid-body rotation](https://quadriviumpress.com/principlesOfMechanics/ch-07-rotation-of-rigid-bodies/) in *Principles of Mechanics*.
 
 (check-07)=
 ## Before you move on
